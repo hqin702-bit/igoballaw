@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制过渡期收官，中国出口企业须完成首次数据申报",
-    "summary": "欧盟CBAM过渡期于2026年底结束，进口商须在2027年1月31日前提交2026年第四季度报告。中国钢铁、铝、水泥、化肥、氢和电力出口企业需配合欧盟客户提供嵌入排放数据，否则面临每吨未申报排放10-50欧元的罚款。建议企业立即核对产品CN代码、建立排放监测体系，并评估2027年起需购买CBAM证书的财务影响。",
-    "source": "来源：欧盟委员会税务与海关同盟总司 · 2026.11.27",
-    "title_en": "EU CBAM Transitional Period Ends: Chinese Exporters Must File First Data Report",
-    "summary_en": "The EU's Carbon Border Adjustment Mechanism (CBAM) transitional period concludes at the end of 2026, with importers required to submit their Q4 2026 reports by 31 January 2027. Chinese exporters of steel, aluminium, cement, fertilisers, hydrogen and electricity must provide embedded emissions data to EU clients or face penalties of €10–50 per tonne of unreported emissions. Companies should immediately verify product CN codes, establish emissions monitoring systems, and assess the financial impact of purchasing CBAM certificates from 2027.",
-    "source_en": "Source: European Commission, DG Taxation and Customs Union · 2026.11.27"
+    "title": "欧盟碳边境调节机制过渡期收官在即，中国出口企业须加快碳足迹合规布局",
+    "summary": "欧盟CBAM过渡期将于2026年底结束，2027年起进入正式征税阶段。覆盖钢铁、铝、水泥、化肥、电力及氢六大行业。中国出口企业需在过渡期内完成产品嵌入碳排放数据核算与申报，并建立可核查的碳足迹管理体系。未及时合规者将面临高额碳关税成本及供应链准入风险。建议企业尽快开展碳盘查、完善MRV机制，并探索低碳工艺与绿电采购以降低税基。",
+    "source": "来源：欧盟委员会CBAM法规实施动态 · 2026.11.30",
+    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Must Accelerate Carbon Footprint Compliance",
+    "summary_en": "The EU's Carbon Border Adjustment Mechanism (CBAM) transitional phase will conclude at the end of 2026, with the definitive regime and carbon levies starting in 2027. The mechanism covers six sectors: iron and steel, aluminium, cement, fertilisers, electricity, and hydrogen. Chinese exporters must complete embedded emissions accounting and reporting during the transitional period and establish a verifiable carbon footprint management system. Non-compliance will result in substantial carbon tariff costs and supply chain access risks. Companies are advised to conduct carbon inventories, enhance MRV mechanisms, and explore low-carbon processes and green electricity procurement to reduce the tax base.",
+    "source_en": "Source: European Commission CBAM implementation updates · 2026.11.30"
   },
   "case": {
-    "title": "新加坡上诉庭确立跨境在线仲裁条款效力认定标准，中企合同条款设计需调整",
-    "summary": "新加坡上诉法院近期在一宗涉华贸易纠纷中裁定，约定通过某国际仲裁机构在线平台仲裁的条款有效，即使该平台规则未明确仲裁地。法院强调，只要条款能合理确定仲裁程序与裁决终局性，即符合《纽约公约》要求。该判决提示中国出海企业：在跨境合同中应明确仲裁地、仲裁规则及裁决效力，避免使用模糊的“在线仲裁”表述，并优先选择《示范法》法域作为仲裁地。",
-    "source": "来源：新加坡上诉法院 · 2026.11",
-    "title_en": "Singapore Appellate Court Sets Test for Validity of Cross-Border Online Arbitration Clauses",
-    "summary_en": "The Singapore Court of Appeal recently upheld an arbitration clause providing for arbitration via an international institution's online platform, even though the platform's rules did not specify a seat. The court stressed that a clause complies with the New York Convention if it reasonably determines the arbitral procedure and the finality of the award. This ruling reminds Chinese outbound businesses to expressly stipulate the seat, rules and finality of arbitration in cross-border contracts, avoid vague 'online arbitration' wording, and prefer Model Law jurisdictions as the seat.",
-    "source_en": "Source: Singapore Court of Appeal · Nov 2026"
+    "title": "新加坡国际商事法庭承认与执行中国法院商事判决，跨境判决互认再获突破",
+    "summary": "近期新加坡国际商事法庭（SICC）依据《选择法院协议公约》及互惠原则，承认并执行一起中国法院作出的商事金钱判决。该案涉及中新两国企业间的货物买卖合同纠纷，SICC重点审查了中国法院管辖权的正当性、程序公正性及判决终局性。此案为中新跨境判决互认提供了重要先例，增强了中国判决在普通法国家的可执行性预期。出海企业可在合同中约定新加坡法院管辖或选择《公约》框架，以提升争议解决的可预见性。",
+    "source": "来源：新加坡国际商事法庭案例观察 · 2026.11",
+    "title_en": "SICC Recognises and Enforces Chinese Commercial Judgment: A Breakthrough in Cross-Border Judgment Reciprocity",
+    "summary_en": "The Singapore International Commercial Court (SICC) recently recognised and enforced a Chinese monetary judgment in a commercial dispute, relying on the Hague Choice of Court Convention and the principle of reciprocity. The case involved a sales contract dispute between Chinese and Singaporean companies. The SICC scrutinised the propriety of jurisdiction, procedural fairness, and finality of the Chinese judgment. This decision sets an important precedent for China-Singapore cross-border judgment recognition and enhances the enforceability of Chinese judgments in common law jurisdictions. Outbound enterprises may consider designating Singapore court jurisdiction or opting into the Convention framework in contracts to improve dispute resolution predictability.",
+    "source_en": "Source: SICC case observations · Nov 2026"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动便利化措施扩展至商贸领域，企业可申请“数据出境白名单”",
-    "summary": "广东省网信办与港澳相关部门近期联合发布操作指引，将大湾区跨境数据流动便利化安排扩展至商贸、物流及专业服务领域。符合条件的企业可申请“数据出境白名单”，在特定场景下免于逐笔安全评估。建议企业梳理跨境数据流，评估是否符合白名单场景（如客户管理、供应链协同），并提前准备数据分类分级与合规审计材料，以享受政策红利。",
-    "source": "来源：广东省互联网信息办公室 · 2026.11",
-    "title_en": "GBA Cross-Border Data Flow Facilitation Extended to Trade and Commerce, 'Data Export Whitelist' Available",
-    "summary_en": "The Cyberspace Administration of Guangdong, together with Hong Kong and Macao authorities, recently issued operational guidelines extending the Greater Bay Area's cross-border data flow facilitation arrangements to trade, logistics and professional services. Eligible companies may apply for a 'data export whitelist', exempting them from case-by-case security assessments in specified scenarios. Businesses should map their cross-border data flows, assess eligibility for whitelist scenarios (e.g., client management, supply chain coordination), and prepare data classification and compliance audit materials in advance to benefit from the policy.",
-    "source_en": "Source: Cyberspace Administration of Guangdong Province · Nov 2026"
+    "title": "粤港澳大湾区跨境数据流动便利化措施升级，涉外企业数据合规路径进一步明确",
+    "summary": "广东省近日发布粤港澳大湾区个人信息跨境流动便利化措施，扩大“数据跨境流动白名单”适用范围，并简化安全评估流程。措施明确，符合条件的企业可通过标准合同或认证方式实现数据出境，同时强化事后监管与问责机制。该政策为区内跨境商贸、金融、医疗等行业提供了更清晰的合规路径，降低了企业数据跨境传输的制度成本。建议企业对照白名单评估自身业务场景，完善数据分类分级与出境风险自评估。",
+    "source": "来源：广东省互联网信息办公室政策发布 · 2026.11",
+    "title_en": "Greater Bay Area Upgrades Cross-Border Data Flow Facilitation, Clarifying Compliance Pathways for Foreign-Related Enterprises",
+    "summary_en": "Guangdong Province has issued new facilitation measures for cross-border personal information flows within the Greater Bay Area, expanding the scope of the 'cross-border data flow whitelist' and simplifying security assessment procedures. Eligible enterprises may transfer data abroad via standard contracts or certification, while post-event supervision and accountability are strengthened. The policy provides clearer compliance pathways for cross-border trade, finance, and healthcare sectors in the region, reducing institutional costs for data transfers. Enterprises are advised to assess their business scenarios against the whitelist and improve data classification and outbound transfer risk self-assessments.",
+    "source_en": "Source: Cyberspace Administration of Guangdong Province policy release · Nov 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：美对华投资限制新规扩围，企业应建立“技术—股权—人员”三维合规筛查",
-    "summary": "秦林蒿律师研判：美国近期将半导体、人工智能、量子计算领域的对华投资限制扩展至更多交易类型，并强化对“明知”标准的执法。中国出海企业及在华合资方应建立“技术—股权—人员”三维合规筛查机制：识别受限技术类别、穿透股权结构、审查美籍人员参与度，并在交易文件中加入合规陈述与保证条款。建议每季度更新筛查清单，对敏感交易提前申请豁免或调整交易架构。",
-    "source": "来源：秦林蒿律师 · 律连全球 · 2026.11.27",
-    "title_en": "Attorney Qin's view: Expanded US Outbound Investment Restrictions on China Require a Three-Dimensional Compliance Screen",
-    "summary_en": "Attorney Qin's view: The United States has recently expanded its outbound investment restrictions on China in semiconductors, artificial intelligence and quantum computing to more transaction types, while strengthening enforcement of the 'knowledge' standard. Chinese outbound companies and their Chinese JV partners should establish a three-dimensional compliance screen covering technology, equity and personnel: identify restricted technology categories, look through equity structures, review US-person involvement, and include compliance representations and warranties in transaction documents. Quarterly updates to the screening list are advised, with early exemption applications or deal restructuring for sensitive transactions.",
-    "source_en": "Source: Attorney Qin Linhao · iGlobal Law · 2026.11.27"
+    "title": "秦林蒿律师研判：美国对外投资审查规则扩围，中国出海企业须重构投资架构与合规防火墙",
+    "summary": "秦林蒿律师研判：美国财政部对外投资审查规则拟进一步扩大至人工智能、量子计算等敏感领域，并强化对间接投资与合资架构的穿透审查。中国出海企业应提前梳理对美投资及涉及美国人士的基金架构，识别受限交易类型，建立投资前的合规筛查机制。建议在交易文件中设置合规陈述与保证、退出机制及免责条款，并动态跟踪规则最终形态，避免因架构不透明触发处罚或强制撤资风险。",
+    "source": "来源：秦林蒿律师团队实务研判 · 2026.11.30",
+    "title_en": "Attorney Qin's view: Expanding US Outbound Investment Screening Requires Chinese Enterprises to Restructure Investment Architecture and Compliance Firewalls",
+    "summary_en": "Attorney Qin's view: The US Treasury's outbound investment screening rules are expected to expand further into sensitive fields such as artificial intelligence and quantum computing, with enhanced look-through review of indirect investments and joint venture structures. Chinese outbound enterprises should map their US investments and fund structures involving US persons, identify prohibited transaction types, and establish pre-investment compliance screening mechanisms. It is advisable to incorporate compliance representations and warranties, exit mechanisms, and indemnity clauses in transaction documents, and to monitor the final rule dynamically to avoid penalties or forced divestment risks arising from opaque structures.",
+    "source_en": "Source: Attorney Qin Linhao's practice analysis · 2026.11.30"
   },
-  "dateLabel": "2026年11月27日 · 星期五",
-  "dateLabel_en": "Friday, November 27, 2026",
-  "issue": 331
+  "dateLabel": "2026年11月30日 · 星期一",
+  "dateLabel_en": "Monday, November 30, 2026",
+  "issue": 334
 }
