@@ -1,35 +1,35 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制进入实质征收阶段，中国出口企业需重构碳成本核算",
-    "summary": "2026年12月，欧盟碳边境调节机制（CBAM）结束过渡期，进入实质征收阶段，覆盖钢铁、铝、水泥、化肥、电力及氢六大行业。中国出口企业须就产品嵌入碳排放提交申报并购买相应凭证，否则面临高额罚则。建议企业立即开展碳足迹盘查，优化供应链低碳采购，并评估在欧盟境内设立合规实体的可行性，以降低跨境碳成本。",
-    "source": "来源：欧盟委员会CBAM过渡期报告 · 2026.12.04",
-    "title_en": "EU CBAM Enters Definitive Phase: Chinese Exporters Must Rethink Carbon Cost Accounting",
-    "summary_en": "In December 2026, the EU Carbon Border Adjustment Mechanism (CBAM) concluded its transitional period and entered the definitive phase, covering six sectors: iron and steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters must now report embedded emissions and purchase corresponding certificates or face heavy penalties. Companies are advised to conduct immediate carbon footprint audits, optimise low-carbon procurement, and assess the feasibility of establishing EU-based compliance entities to mitigate cross-border carbon costs.",
-    "source_en": "Source: European Commission CBAM Transitional Report · 2026.12.04"
+    "title": "欧盟碳边境调节机制过渡期收官在即，中国出口企业须加速碳数据合规布局",
+    "summary": "欧盟碳边境调节机制（CBAM）过渡期将于2026年底结束，2027年起进入实质性征收阶段。近期欧盟委员会发布过渡期最终报告指南，强调进口商须提交完整嵌入碳排放数据。中国钢铁、铝、化肥等行业出口企业面临碳成本传导压力，建议尽快建立产品级碳足迹核算体系，完善供应商数据链，并探索与欧盟认可的核查机构合作，以降低未来合规成本与贸易摩擦风险。",
+    "source": "来源：欧盟委员会官网 · 2026.12.04",
+    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Urged to Accelerate Carbon Data Compliance",
+    "summary_en": "The EU Carbon Border Adjustment Mechanism (CBAM) transitional period will conclude at the end of 2026, with substantive levies starting in 2027. The European Commission recently issued final guidance on transitional reporting, stressing that importers must submit complete embedded emissions data. Chinese exporters in steel, aluminium, and fertilisers face carbon cost pass-through pressure. Companies should establish product-level carbon footprint accounting, improve supplier data chains, and engage EU-accredited verifiers to reduce future compliance costs and trade friction risks.",
+    "source_en": "Source: European Commission · 2026.12.04"
   },
   "case": {
-    "title": "新加坡仲裁庭认定跨境数据合规瑕疵不构成不可抗力，中国企业败诉需赔偿",
-    "summary": "某中国科技企业与东南亚客户因数据本地化合规争议提交新加坡国际仲裁中心（SIAC）仲裁。仲裁庭认为，企业未能在合同约定的过渡期内完成数据出境安全评估，属于可预见的合规风险，不构成不可抗力，裁决中国企业承担违约赔偿责任。本案提示出海企业应在合同中明确数据合规责任分配与免责边界，并提前部署合规预案。",
-    "source": "来源：新加坡国际仲裁中心（SIAC）案例摘要 · 2026.11",
-    "title_en": "SIAC Tribunal Rules Cross-Border Data Compliance Defect Not Force Majeure, Chinese Company Liable",
-    "summary_en": "A Chinese tech company faced arbitration at the Singapore International Arbitration Centre (SIAC) over a data localisation compliance dispute with a Southeast Asian client. The tribunal held that the company's failure to complete a data export security assessment within the contractual transition period was a foreseeable compliance risk and did not constitute force majeure, ordering the Chinese company to pay damages for breach. The case highlights the need for outbound enterprises to clearly allocate data compliance responsibilities and define exemption boundaries in contracts, and to deploy compliance contingency plans in advance.",
-    "source_en": "Source: SIAC Case Summary · 2026.11"
+    "title": "新加坡上诉庭确立跨境电子提单法律地位，助力数字贸易规则衔接",
+    "summary": "新加坡上诉庭近期在一起涉及电子提单的贸易融资纠纷中，首次明确符合《电子贸易文件法》要求的电子提单具有与纸质提单同等法律效力，可作为物权凭证。该案涉及中国出口商与东南亚进口商之间的信用证交易，判决为跨境数字贸易提供了可预见性。建议中国企业在采用电子提单时，确保平台符合相关法律的技术中立标准，并在合同中明确电子记录转让规则，以防范物权争议。",
+    "source": "来源：新加坡最高法院 · 2026.11",
+    "title_en": "Singapore Appellate Court Affirms Legal Status of Cross-Border Electronic Bills of Lading",
+    "summary_en": "Singapore's Appellate Division recently ruled for the first time that electronic bills of lading meeting the requirements of the Electronic Transactions Act have the same legal effect as paper bills, capable of serving as documents of title. The case involved a letter of credit transaction between a Chinese exporter and a Southeast Asian importer, providing predictability for cross-border digital trade. Chinese companies using e-B/Ls should ensure platforms meet technology-neutral standards and specify transfer rules in contracts to mitigate title disputes.",
+    "source_en": "Source: Supreme Court of Singapore · 2026.11"
   },
   "policy": {
-    "title": "粤港澳大湾区试点放宽跨境数据流动，特定行业可适用负面清单管理",
-    "summary": "2026年12月，粤港澳大湾区在数据跨境流动领域推出试点政策，对金融、医疗、跨境电商等特定行业实行负面清单管理，清单外数据可自由流动至港澳地区。企业需完成数据出境安全自评估并备案，方可适用便利化措施。建议相关企业梳理数据资产，对照负面清单调整业务流程，并利用大湾区政策红利优化跨境数据架构。",
-    "source": "来源：广东省人民政府新闻办公室 · 2026.12",
-    "title_en": "Greater Bay Area Pilots Relaxed Cross-Border Data Flow with Negative List for Key Sectors",
-    "summary_en": "In December 2026, the Guangdong-Hong Kong-Macao Greater Bay Area introduced a pilot policy on cross-border data flow, applying a negative list approach to sectors such as finance, healthcare, and cross-border e-commerce. Data outside the list may flow freely to Hong Kong and Macao. Companies must complete a self-assessment of data export security and file it to benefit from the facilitation measures. Relevant enterprises are advised to map their data assets, adjust business processes against the negative list, and leverage GBA policy dividends to optimise cross-border data architecture.",
-    "source_en": "Source: Information Office of Guangdong Provincial People's Government · 2026.12"
+    "title": "粤港澳大湾区跨境数据流动便利化再升级，涉外企业数据出境合规路径更清晰",
+    "summary": "广东省近日发布粤港澳大湾区跨境数据流动便利化措施，进一步扩大数据出境安全管理试点范围，明确科研、金融、医疗等领域一般数据可适用简易程序。同时，澳门与横琴粤澳深度合作区之间建立数据跨境传输“白名单”机制。建议大湾区涉外企业梳理数据资产，优先通过安全评估或标准合同备案实现合规出境，并关注行业主管部门发布的目录与指引，降低数据合规不确定性。",
+    "source": "来源：广东省人民政府 · 2026.12",
+    "title_en": "Greater Bay Area Cross-Border Data Flow Facilitation Upgraded, Clearer Compliance Paths for Foreign-Related Enterprises",
+    "summary_en": "Guangdong Province recently released measures to facilitate cross-border data flows in the Greater Bay Area, expanding pilot security management for data exports and clarifying simplified procedures for general data in research, finance, and healthcare. A 'whitelist' mechanism for cross-border data transfers has also been established between Macao and the Hengqin Guangdong-Macao Deep Cooperation Zone. Foreign-related enterprises in the GBA should map data assets, prioritise compliance through security assessments or standard contract filings, and monitor sector-specific catalogues to reduce regulatory uncertainty.",
+    "source_en": "Source: Guangdong Provincial People's Government · 2026.12"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：出口管制与经济制裁联动加剧，企业须建立全链条合规筛查机制",
-    "summary": "秦林蒿律师研判：近期多国出口管制与经济制裁措施呈现联动收紧趋势，跨境交易面临更高的合规风险。企业应将合规筛查嵌入采购、销售、物流及金融全链条，对交易对手、最终用途及运输路径进行动态监控，并完善合同中的制裁免责与终止条款。建议定期开展合规培训与审计，确保业务团队及时识别并规避高风险交易，必要时寻求专业法律意见。",
-    "source": "来源：律连全球·iGlobal Law 编辑部 · 2026.12.04",
-    "title_en": "Attorney Qin's view: Tightening Nexus of Export Controls and Sanctions Requires Full-Chain Compliance Screening",
-    "summary_en": "Attorney Qin's view: Recent months have seen a tightening nexus between export controls and economic sanctions across multiple jurisdictions, exposing cross-border transactions to heightened compliance risks. Companies should embed compliance screening across the entire chain—procurement, sales, logistics, and finance—with dynamic monitoring of counterparties, end-uses, and shipping routes, and refine sanctions exemption and termination clauses in contracts. Regular compliance training and audits are recommended to help business teams identify and avoid high-risk transactions promptly, with professional legal advice sought when necessary.",
-    "source_en": "Source: iGlobal Law Editorial Desk · 2026.12.04"
+    "title": "秦林蒿律师：美国对外投资审查新规落地，中国企业的应对策略与合规要点",
+    "summary": "秦林蒿律师研判：美国财政部外国投资委员会（CFIUS）近期强化对华半导体、人工智能等领域投资审查，并扩大“反向CFIUS”规则适用范围。中国企业在美投资或与美国资本合作时，应提前进行交易架构设计，评估是否触发强制申报，并善用缓解协议。同时，建议企业建立内部合规审查机制，对关键技术出口、数据跨境等环节实施动态监控，必要时寻求专业法律意见以降低交易被否决风险。",
+    "source": "来源：美国财政部 · 2026.12",
+    "title_en": "Attorney Qin's view: New US Outbound Investment Review Rules — Strategies and Compliance Points for Chinese Firms",
+    "summary_en": "Attorney Qin's view: The US Treasury's CFIUS has recently tightened reviews of investments in Chinese semiconductors and AI, and expanded the scope of 'reverse CFIUS' rules. Chinese companies investing in the US or partnering with US capital should design transaction structures in advance, assess whether mandatory filings are triggered, and utilise mitigation agreements. Firms should also establish internal compliance review mechanisms, dynamically monitor key technology exports and cross-border data flows, and seek professional legal advice when necessary to reduce the risk of deal rejection.",
+    "source_en": "Source: US Department of the Treasury · 2026.12"
   },
   "dateLabel": "2026年12月4日 · 星期五",
   "dateLabel_en": "Friday, December 4, 2026",
