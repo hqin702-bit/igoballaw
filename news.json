@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制过渡期收官在即，中国出口企业需加速碳数据合规布局",
-    "summary": "欧盟CBAM过渡期将于2026年底结束，2027年起进入正式征税阶段。近期欧盟委员会发布过渡期数据申报常见问题指南，强调进口商须确保申报数据可核查。中国钢铁、铝、化肥等行业出口企业面临碳成本传导压力。建议企业尽快建立产品级碳足迹核算体系，完善与欧盟进口商的数据对接，并关注CBAM证书购买与抵扣规则的最新细则，以降低合规成本。",
-    "source": "来源：欧盟委员会税务与海关同盟总司 · 2026.12.08",
-    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Urged to Accelerate Carbon Data Compliance",
-    "summary_en": "The EU's Carbon Border Adjustment Mechanism (CBAM) transitional period will conclude at the end of 2026, with the definitive regime and levy applying from 2027. The European Commission recently issued FAQs on transitional data reporting, stressing that importers must ensure verifiable data. Chinese exporters in steel, aluminium, and fertilisers face carbon cost pass-through pressure. Companies should establish product-level carbon footprint accounting, enhance data interfaces with EU importers, and monitor rules on CBAM certificate purchases and deductions to minimise compliance costs.",
-    "source_en": "Source: European Commission DG TAXUD · 2026.12.08"
+    "title": "欧盟碳边境调节机制过渡期收官在即，中国出口企业须加速碳数据合规布局",
+    "summary": "欧盟CBAM过渡期将于2026年底结束，2027年起进入正式征税阶段。近期欧盟委员会发布过渡期最终版申报指引，强调对钢铁、铝、水泥、化肥、电力及氢六大行业嵌入排放的核查要求。中国出口企业面临碳数据可追溯性、第三方核查机构资质及默认值适用等挑战。建议企业尽快建立产品级碳排放核算体系，优先选择欧盟认可的核查机构合作，并关注过渡期最后一批季度报告的提交截止日，避免因数据缺口导致2027年成本激增。",
+    "source": "来源：欧盟委员会税务与海关同盟总司 · 2026.12.09",
+    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Must Accelerate Carbon Data Compliance",
+    "summary_en": "The EU's Carbon Border Adjustment Mechanism (CBAM) transitional period ends in late 2026, with definitive levies applying from 2027. The European Commission's final transitional reporting guidance underscores verification requirements for embedded emissions in steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters face challenges in carbon data traceability, verifier accreditation and default value application. Companies should establish product-level carbon accounting, engage EU-accredited verifiers, and monitor the deadline for the final quarterly reports to avoid cost surges in 2027 due to data gaps.",
+    "source_en": "Source: European Commission DG TAXUD · 2026.12.09"
   },
   "case": {
-    "title": "新加坡国际商事法庭首例承认中国法院商事判决，跨境债权执行路径进一步拓宽",
-    "summary": "近期新加坡高等法院依据《选择法院协议公约》及普通法规则，承认一起中国法院作出的商事金钱判决，并允许在新加坡执行。该案明确：双方约定中国法院排他管辖且判决终局性得到证明时，新加坡法院可承认其效力。对于在新加坡有资产的中国胜诉债权人，此案提供了可操作的执行路径。建议企业在跨境合同中明确选择中国法院管辖，并保留判决终局性证据，以便后续境外承认与执行。",
-    "source": "来源：新加坡高等法院 · 2026.11",
-    "title_en": "Singapore International Commercial Court Recognises Chinese Commercial Judgment for First Time, Broadening Cross-Border Debt Enforcement",
-    "summary_en": "The Singapore High Court recently recognised a Chinese monetary judgment under the Hague Choice of Court Convention and common law rules, permitting enforcement in Singapore. The court clarified that where parties agree to exclusive jurisdiction of Chinese courts and finality is proven, Singapore courts may recognise the judgment. This offers a viable enforcement route for Chinese judgment creditors with assets in Singapore. Companies should specify Chinese court jurisdiction in cross-border contracts and preserve evidence of finality to facilitate subsequent recognition and enforcement abroad.",
-    "source_en": "Source: High Court of Singapore · 2026.11"
+    "title": "新加坡上诉庭明确跨境仲裁中第三方资助披露义务，中资企业参与国际仲裁须审慎管理资助安排",
+    "summary": "新加坡上诉庭近期在一起涉及中资企业的国际商事仲裁相关司法审查中，明确了当事人及代理律师对第三方资助安排的披露义务范围，强调未披露可能构成程序瑕疵并影响裁决执行。该案提示中国企业在选择新加坡、香港等仲裁地时，应审查资助协议中的控制权条款、费用担保风险及披露义务，避免因资助安排不当导致仲裁裁决在《纽约公约》下被挑战。建议企业在签署资助协议前进行冲突检索，并确保仲裁庭及时获知资助存在及资助方身份。",
+    "source": "来源：新加坡上诉庭 · 2026年11月",
+    "title_en": "Singapore Court of Appeal Clarifies Third-Party Funding Disclosure in Cross-Border Arbitration: Chinese Companies Must Manage Funding Arrangements Prudently",
+    "summary_en": "In a recent judicial review arising from an international commercial arbitration involving a Chinese company, the Singapore Court of Appeal clarified the scope of disclosure obligations regarding third-party funding arrangements for parties and counsel, stressing that non-disclosure may constitute procedural irregularity and affect enforcement. The case signals that Chinese companies choosing Singapore, Hong Kong or other arbitral seats should scrutinise control provisions, security for costs risks and disclosure duties in funding agreements to avoid challenges under the New York Convention. Pre-signing conflict checks and timely notification to tribunals of the funder's identity are recommended.",
+    "source_en": "Source: Singapore Court of Appeal · November 2026"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动新规落地，企业个人信息出境需完成安全评估或认证",
-    "summary": "广东省近日发布粤港澳大湾区个人信息跨境流动便利化措施，明确大湾区内地城市与港澳之间符合条件的数据跨境流动可适用简化流程。企业需根据《个人信息保护法》及配套规定，选择安全评估、认证或标准合同等合规路径。对于频繁进行跨境人力资源管理与客户数据交换的企业，建议优先评估是否适用大湾区便利化安排，并建立数据分类分级与出境记录制度，确保合规可追溯。",
-    "source": "来源：广东省互联网信息办公室 · 2026.12",
-    "title_en": "New GBA Cross-Border Data Flow Rules Take Effect: Personal Information Export Requires Security Assessment or Certification",
-    "summary_en": "Guangdong Province recently issued facilitation measures for cross-border personal information flows within the Greater Bay Area (GBA), allowing eligible data transfers between mainland GBA cities and Hong Kong/Macau under simplified procedures. Companies must choose compliance pathways under the Personal Information Protection Law (PIPL) and its implementing rules, such as security assessment, certification, or standard contracts. For businesses frequently engaged in cross-border HR management and customer data exchange, it is advisable to assess eligibility for GBA facilitation arrangements and establish data classification and export record systems to ensure traceable compliance.",
-    "source_en": "Source: Cyberspace Administration of Guangdong Province · 2026.12"
+    "title": "粤港澳大湾区跨境数据流动便利化再升级，南沙、前海试点扩大一般数据清单适用范围",
+    "summary": "广东省网信办近期发布大湾区跨境数据流动便利化措施，在南沙、前海等片区扩大一般数据清单适用范围，允许符合条件的企业在安全评估框架下更便捷地向香港、澳门传输非敏感商业数据。措施强调“负面清单+备案”管理模式，并优化了个人信息出境标准合同的备案流程。对于跨境电商、供应链金融及跨境物流企业而言，这意味着数据出境合规成本有望降低。建议企业对照最新清单梳理自身数据类型，及时完成备案或安全评估，并建立数据分类分级台账以应对后续监管核查。",
+    "source": "来源：广东省互联网信息办公室 · 2026年11月",
+    "title_en": "Greater Bay Area Cross-Border Data Flow Facilitation Upgraded: Nansha and Qianhai Pilot Zones Expand General Data List",
+    "summary_en": "The Cyberspace Administration of Guangdong recently issued measures to facilitate cross-border data flows in the Greater Bay Area, expanding the general data list in Nansha, Qianhai and other pilot zones to allow qualifying enterprises to transfer non-sensitive commercial data to Hong Kong and Macao more easily under a security assessment framework. The measures emphasise a 'negative list plus filing' model and streamline the filing process for standard contracts on personal information export. For e-commerce, supply chain finance and cross-border logistics companies, compliance costs are expected to fall. Enterprises should map their data types against the latest list, complete filings or assessments, and maintain data classification ledgers for regulatory checks.",
+    "source_en": "Source: Cyberspace Administration of Guangdong Province · November 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：美国对外投资审查新规扩围，中国出海企业应重构投资架构与合规防火墙",
-    "summary": "秦林蒿律师研判：美国财政部外国投资委员会（CFIUS）近期强化对半导体、人工智能、量子技术等敏感领域的对外投资审查，并扩大“受关注国家”范围。中国企业在美投资或与美国技术合作时，面临更严格的申报与缓解协议要求。建议企业：一是在交易前开展CFIUS风险筛查，明确是否涉及关键技术；二是设计分层投资架构，隔离敏感资产；三是完善内部合规体系，保留交易文件与沟通记录，以应对潜在审查与执法。",
-    "source": "来源：美国财政部 · 2026.12",
-    "title_en": "Attorney Qin's view: Expanded US Outbound Investment Review Requires Chinese Companies to Restructure Investment Architecture and Compliance Firewalls",
-    "summary_en": "Attorney Qin's view: The US Treasury's CFIUS has recently tightened scrutiny of outbound investments in sensitive sectors such as semiconductors, AI, and quantum technologies, and expanded the scope of 'countries of concern'. Chinese companies investing in the US or engaging in technology cooperation face stricter filing and mitigation agreement requirements. Recommendations: first, conduct pre-transaction CFIUS risk screening to identify involvement of critical technologies; second, design layered investment structures to isolate sensitive assets; third, strengthen internal compliance systems and retain transaction documents and communications to prepare for potential reviews and enforcement.",
-    "source_en": "Source: US Department of the Treasury · 2026.12"
+    "title": "秦林蒿律师研判：美国对外投资审查新规扩围，中国科技企业须重构跨境投融资合规架构",
+    "summary": "秦林蒿律师研判：美国财政部近期拟进一步扩大对外投资审查范围，将更多涉及人工智能、量子计算及先进半导体的对外投资纳入申报要求。对中资背景企业而言，这意味着通过境外子公司或基金进行的对美技术投资、以及接受美资的融资交易均可能触发申报义务。实务上，建议企业立即梳理现有及拟议交易中的美资参与度、技术领域及控制权安排，评估是否落入新规；在交易文件中设置合规陈述与保证、分手费及监管审批先决条件；同时考虑通过调整股权结构或引入非美资共同投资人降低触发风险。切勿以拆分交易方式规避审查，否则可能面临民事甚至刑事处罚。",
+    "source": "来源：美国财政部投资安全办公室 · 2026年11月",
+    "title_en": "Attorney Qin's View: US Outbound Investment Review Expansion Requires Chinese Tech Firms to Restructure Cross-Border Investment Compliance",
+    "summary_en": "Attorney Qin's view: The US Treasury is poised to further expand outbound investment screening, bringing more AI, quantum computing and advanced semiconductor investments under notification requirements. For Chinese-backed enterprises, this means US-bound technology investments through offshore subsidiaries or funds, as well as financing rounds involving US capital, may trigger filing obligations. Practically, companies should immediately map US capital participation, technology sectors and control arrangements in existing and proposed deals to assess exposure; incorporate compliance representations, break fees and regulatory approval conditions in transaction documents; and consider adjusting equity structures or bringing in non-US co-investors to mitigate trigger risks. Do not structure transactions to evade review, as civil and even criminal penalties may follow.",
+    "source_en": "Source: US Department of the Treasury, Office of Investment Security · November 2026"
   },
-  "dateLabel": "2026年12月8日 · 星期二",
-  "dateLabel_en": "Tuesday, December 8, 2026",
-  "issue": 342
+  "dateLabel": "2026年12月9日 · 星期三",
+  "dateLabel_en": "Wednesday, December 9, 2026",
+  "issue": 343
 }
