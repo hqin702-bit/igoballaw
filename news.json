@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制过渡期收官在即，中国出口企业须加速碳数据合规布局",
-    "summary": "欧盟CBAM过渡期将于2026年底结束，2027年起进入正式征税阶段。近期欧盟委员会发布过渡期最终版申报指引，强调对钢铁、铝、水泥、化肥、电力及氢六大行业嵌入排放的核查要求。中国出口企业面临碳数据可追溯性、第三方核查机构资质及默认值适用等挑战。建议企业尽快建立产品级碳排放核算体系，优先选择欧盟认可的核查机构合作，并关注过渡期最后一批季度报告的提交截止日，避免因数据缺口导致2027年成本激增。",
-    "source": "来源：欧盟委员会税务与海关同盟总司 · 2026.12.09",
-    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Must Accelerate Carbon Data Compliance",
-    "summary_en": "The EU's Carbon Border Adjustment Mechanism (CBAM) transitional period ends in late 2026, with definitive levies applying from 2027. The European Commission's final transitional reporting guidance underscores verification requirements for embedded emissions in steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters face challenges in carbon data traceability, verifier accreditation and default value application. Companies should establish product-level carbon accounting, engage EU-accredited verifiers, and monitor the deadline for the final quarterly reports to avoid cost surges in 2027 due to data gaps.",
-    "source_en": "Source: European Commission DG TAXUD · 2026.12.09"
+    "title": "欧盟碳边境调节机制过渡期临近尾声，中国出口企业须加快碳足迹核算与申报准备",
+    "summary": "欧盟碳边境调节机制（CBAM）过渡期将于2026年底结束，2027年起进入正式征收阶段。近期欧盟委员会发布过渡期申报数据质量评估，指出部分进口商申报信息不完整。中国钢铁、铝、化肥等行业出口企业面临碳成本传导压力，需尽快建立产品级碳足迹核算体系，完善与欧盟进口商的申报协作机制，并关注间接排放核算规则调整。",
+    "source": "来源：欧盟委员会气候行动总司 · 2026.12.10",
+    "title_en": "EU CBAM Transitional Period Nears End: Chinese Exporters Urged to Accelerate Carbon Footprint Accounting and Reporting",
+    "summary_en": "The transitional period of the EU Carbon Border Adjustment Mechanism (CBAM) will conclude at the end of 2026, with the definitive regime starting in 2027. The European Commission recently published an assessment of reporting data quality, noting incomplete information in some importers' filings. Chinese exporters in steel, aluminium, and fertilisers face carbon cost pass-through pressure and should promptly establish product-level carbon footprint accounting systems, improve coordination with EU importers on reporting, and monitor adjustments to indirect emission calculation rules.",
+    "source_en": "Source: European Commission DG CLIMA · 2026.12.10"
   },
   "case": {
-    "title": "新加坡上诉庭明确跨境仲裁中第三方资助披露义务，中资企业参与国际仲裁须审慎管理资助安排",
-    "summary": "新加坡上诉庭近期在一起涉及中资企业的国际商事仲裁相关司法审查中，明确了当事人及代理律师对第三方资助安排的披露义务范围，强调未披露可能构成程序瑕疵并影响裁决执行。该案提示中国企业在选择新加坡、香港等仲裁地时，应审查资助协议中的控制权条款、费用担保风险及披露义务，避免因资助安排不当导致仲裁裁决在《纽约公约》下被挑战。建议企业在签署资助协议前进行冲突检索，并确保仲裁庭及时获知资助存在及资助方身份。",
-    "source": "来源：新加坡上诉庭 · 2026年11月",
-    "title_en": "Singapore Court of Appeal Clarifies Third-Party Funding Disclosure in Cross-Border Arbitration: Chinese Companies Must Manage Funding Arrangements Prudently",
-    "summary_en": "In a recent judicial review arising from an international commercial arbitration involving a Chinese company, the Singapore Court of Appeal clarified the scope of disclosure obligations regarding third-party funding arrangements for parties and counsel, stressing that non-disclosure may constitute procedural irregularity and affect enforcement. The case signals that Chinese companies choosing Singapore, Hong Kong or other arbitral seats should scrutinise control provisions, security for costs risks and disclosure duties in funding agreements to avoid challenges under the New York Convention. Pre-signing conflict checks and timely notification to tribunals of the funder's identity are recommended.",
-    "source_en": "Source: Singapore Court of Appeal · November 2026"
+    "title": "新加坡国际商事法庭承认与执行中国法院商事判决，明确互惠原则适用标准",
+    "summary": "新加坡国际商事法庭（SICC）近期在一起商事判决承认与执行案中，依据中新两国关于承认与执行商事判决的谅解备忘录精神，认定中国法院判决符合互惠原则，裁定予以承认和执行。该案明确：互惠关系不要求先例判决，而是基于两国司法合作框架与司法实践的整体评估。对于在“一带一路”沿线有资产布局的中国企业，该案为跨境债权实现提供了新路径，建议在交易文件中优先选择新加坡作为争议解决地或资产所在地。",
+    "source": "来源：新加坡国际商事法庭 · 2026.11",
+    "title_en": "SICC Recognises and Enforces Chinese Commercial Judgment, Clarifying Reciprocity Standard",
+    "summary_en": "The Singapore International Commercial Court (SICC) recently recognised and enforced a Chinese court judgment in a commercial case, applying the spirit of the China-Singapore Memorandum of Understanding on the Recognition and Enforcement of Commercial Judgments. The court held that reciprocity does not require prior precedent but is assessed based on the overall judicial cooperation framework and practice between the two countries. For Chinese enterprises with assets along the Belt and Road, this case offers a new avenue for cross-border debt recovery, and it is advisable to consider Singapore as a preferred dispute resolution venue or asset location in transaction documents.",
+    "source_en": "Source: Singapore International Commercial Court · Nov 2026"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动便利化再升级，南沙、前海试点扩大一般数据清单适用范围",
-    "summary": "广东省网信办近期发布大湾区跨境数据流动便利化措施，在南沙、前海等片区扩大一般数据清单适用范围，允许符合条件的企业在安全评估框架下更便捷地向香港、澳门传输非敏感商业数据。措施强调“负面清单+备案”管理模式，并优化了个人信息出境标准合同的备案流程。对于跨境电商、供应链金融及跨境物流企业而言，这意味着数据出境合规成本有望降低。建议企业对照最新清单梳理自身数据类型，及时完成备案或安全评估，并建立数据分类分级台账以应对后续监管核查。",
-    "source": "来源：广东省互联网信息办公室 · 2026年11月",
-    "title_en": "Greater Bay Area Cross-Border Data Flow Facilitation Upgraded: Nansha and Qianhai Pilot Zones Expand General Data List",
-    "summary_en": "The Cyberspace Administration of Guangdong recently issued measures to facilitate cross-border data flows in the Greater Bay Area, expanding the general data list in Nansha, Qianhai and other pilot zones to allow qualifying enterprises to transfer non-sensitive commercial data to Hong Kong and Macao more easily under a security assessment framework. The measures emphasise a 'negative list plus filing' model and streamline the filing process for standard contracts on personal information export. For e-commerce, supply chain finance and cross-border logistics companies, compliance costs are expected to fall. Enterprises should map their data types against the latest list, complete filings or assessments, and maintain data classification ledgers for regulatory checks.",
-    "source_en": "Source: Cyberspace Administration of Guangdong Province · November 2026"
+    "title": "粤港澳大湾区跨境商事纠纷“一站式”解纷平台上线，实现调解、仲裁、诉讼在线衔接",
+    "summary": "广东省高级人民法院与香港特区政府律政司、澳门特区政府法务局联合推出粤港澳大湾区跨境商事纠纷“一站式”在线解纷平台，整合三地调解、仲裁与诉讼资源，支持在线立案、证据交换、调解及司法确认。平台首期覆盖货物买卖、服务合同、知识产权等常见跨境商事纠纷类型。企业可通过平台申请跨境调解，达成的调解协议可经法院司法确认后在三地申请执行，显著降低跨境维权时间与成本。",
+    "source": "来源：广东省高级人民法院 · 2026.12",
+    "title_en": "GBA Launches One-Stop Online Dispute Resolution Platform for Cross-Border Commercial Disputes",
+    "summary_en": "The Guangdong High People's Court, the Hong Kong Department of Justice, and the Macao Legal Affairs Bureau have jointly launched a one-stop online dispute resolution platform for cross-border commercial disputes in the Guangdong-Hong Kong-Macao Greater Bay Area. The platform integrates mediation, arbitration, and litigation resources across the three jurisdictions, supporting online case filing, evidence exchange, mediation, and judicial confirmation. Initially covering common cross-border commercial disputes such as sales of goods, service contracts, and intellectual property, the platform allows enterprises to apply for cross-border mediation, with settlement agreements enforceable in all three jurisdictions after judicial confirmation, significantly reducing the time and cost of cross-border enforcement.",
+    "source_en": "Source: Guangdong High People's Court · Dec 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：美国对外投资审查新规扩围，中国科技企业须重构跨境投融资合规架构",
-    "summary": "秦林蒿律师研判：美国财政部近期拟进一步扩大对外投资审查范围，将更多涉及人工智能、量子计算及先进半导体的对外投资纳入申报要求。对中资背景企业而言，这意味着通过境外子公司或基金进行的对美技术投资、以及接受美资的融资交易均可能触发申报义务。实务上，建议企业立即梳理现有及拟议交易中的美资参与度、技术领域及控制权安排，评估是否落入新规；在交易文件中设置合规陈述与保证、分手费及监管审批先决条件；同时考虑通过调整股权结构或引入非美资共同投资人降低触发风险。切勿以拆分交易方式规避审查，否则可能面临民事甚至刑事处罚。",
-    "source": "来源：美国财政部投资安全办公室 · 2026年11月",
-    "title_en": "Attorney Qin's View: US Outbound Investment Review Expansion Requires Chinese Tech Firms to Restructure Cross-Border Investment Compliance",
-    "summary_en": "Attorney Qin's view: The US Treasury is poised to further expand outbound investment screening, bringing more AI, quantum computing and advanced semiconductor investments under notification requirements. For Chinese-backed enterprises, this means US-bound technology investments through offshore subsidiaries or funds, as well as financing rounds involving US capital, may trigger filing obligations. Practically, companies should immediately map US capital participation, technology sectors and control arrangements in existing and proposed deals to assess exposure; incorporate compliance representations, break fees and regulatory approval conditions in transaction documents; and consider adjusting equity structures or bringing in non-US co-investors to mitigate trigger risks. Do not structure transactions to evade review, as civil and even criminal penalties may follow.",
-    "source_en": "Source: US Department of the Treasury, Office of Investment Security · November 2026"
+    "title": "秦林蒿律师研判：美国对外投资审查新规扩围，企业须重构跨境投资合规架构",
+    "summary": "秦林蒿律师研判：美国财政部外国投资委员会（CFIUS）近期扩大对外投资审查范围，将半导体、人工智能、量子计算等领域的部分对外投资纳入申报要求，并强化对“规避行为”的追溯审查。建议中国企业：一、对美投资或与美国技术合作前，开展交易架构合规筛查；二、审慎设计合资、许可与研发合作条款，避免触发“控制权”或“关键技术”认定；三、建立内部合规台账，保留商业决策证据；四、利用豁免通道提前沟通，降低交易不确定性。",
+    "source": "来源：美国财政部 · 2026.12",
+    "title_en": "Attorney Qin's view: Expanded US Outbound Investment Review Requires Companies to Restructure Cross-Border Compliance Architecture",
+    "summary_en": "Attorney Qin's view: The US Department of the Treasury's CFIUS has recently expanded the scope of outbound investment review, bringing certain investments in semiconductors, artificial intelligence, and quantum computing under notification requirements and strengthening retrospective scrutiny of circumvention. Chinese companies are advised to: (1) conduct compliance screening of transaction structures before investing in or cooperating technologically with the US; (2) carefully design joint venture, licensing, and R&D cooperation clauses to avoid triggering control or critical technology determinations; (3) establish internal compliance records and retain evidence of business decisions; and (4) use exemption channels for early engagement to reduce transaction uncertainty.",
+    "source_en": "Source: US Department of the Treasury · Dec 2026"
   },
-  "dateLabel": "2026年12月9日 · 星期三",
-  "dateLabel_en": "Wednesday, December 9, 2026",
-  "issue": 343
+  "dateLabel": "2026年12月10日 · 星期四",
+  "dateLabel_en": "Thursday, December 10, 2026",
+  "issue": 344
 }
