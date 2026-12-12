@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "本周全球经贸主线：出口管制与制裁网络趋密，关税工具化加速供应链重构",
-    "summary": "本周国际经贸法律环境呈现三条主线：一是美欧对先进计算、半导体设备及涉俄转口的出口管制与二级制裁持续收紧，合规审查从交易端前移至物流与金融端；二是关税工具化趋势明显，多国以反倾销、保障措施及碳边境调节机制替代传统关税，抬高出海企业成本；三是区域贸易协定与供应链尽调立法并行，东南亚、中东成为产能转移热点但原产地规则风险上升。总体看，合规能力正从成本项转为出海企业的市场准入前提。",
-    "source": "来源：综合WTO、美国BIS、欧盟委员会及主要律所公开信息 · 本周",
-    "title_en": "Weekly Global Trade Law主线: Tighter Export Controls and Sanctions, Tariffs as Tools Accelerate Supply Chain Restructuring",
-    "summary_en": "This week's international trade law landscape is defined by three trends: first, the US and EU continue to tighten export controls and secondary sanctions on advanced computing, semiconductor equipment and Russia-related transshipment, shifting compliance scrutiny from transaction level to logistics and finance; second, tariffs are increasingly used as tools, with anti-dumping, safeguard measures and carbon border adjustment mechanisms replacing traditional tariffs and raising costs for outbound Chinese firms; third, regional trade agreements and supply chain due diligence legislation proceed in parallel, with Southeast Asia and the Middle East becoming capacity relocation hotspots but rising risks under rules of origin. Overall, compliance capability is turning from a cost item into a market access precondition for outbound enterprises.",
-    "source_en": "Source: Compiled from WTO, US BIS, European Commission and major law firm public information · this week"
+    "title": "本周全球经贸主线：出口管制协同收紧、关税工具政治化与供应链合规前置",
+    "summary": "本周国际经贸主线呈现三重趋势：一是美欧在先进计算与半导体设备领域持续推动出口管制协同，第三国转运与最终用途审查趋严；二是关税工具更趋政治化，双边谈判与贸易救济调查交替使用，企业面临税率与规则双重不确定性；三是主要经济体强化供应链尽调与强迫劳动审查，合规节点前移至采购与投资决策阶段。对中国出海企业而言，单一市场依赖与转口路径的合规风险同步上升，需将管制清单比对、原产地管理与合同免责条款纳入常态化风控。",
+    "source": "来源：综合美国商务部、欧盟委员会及WTO相关通报 · 本周",
+    "title_en": "Weekly Global Trade Law Pulse: Tightening Export Controls, Politicized Tariffs and Upstream Supply-Chain Compliance",
+    "summary_en": "This week's international trade landscape is defined by three trends. First, the US and EU continue to align export controls on advanced computing and semiconductor equipment, with stricter end-use and third-country diversion scrutiny. Second, tariff instruments are increasingly politicized, alternating between bilateral negotiations and trade-remedy probes, leaving firms exposed to both rate and rule uncertainty. Third, major economies are reinforcing supply-chain due diligence and forced-labor reviews, pushing compliance upstream into procurement and investment decisions. For Chinese outbound enterprises, reliance on a single market and transshipment routes now carries heightened compliance risk, making control-list screening, origin management and contractual carve-outs part of routine risk control.",
+    "source_en": "Source: Compiled from US Department of Commerce, European Commission and WTO notifications · this week"
   },
   "case": {
-    "title": "本周案例观察：跨境仲裁中临时措施与在线庭审效力获承认，域外取证合规再成焦点",
-    "summary": "本周值得关注的是一条跨境商事仲裁的司法审查动向：某境外仲裁机构作出的临时措施决定在境内关联诉讼中被法院审慎考量，同时在线庭审的程序效力在承认与执行环节获得正面评价。启示在于，出海企业在合同中应明确仲裁地、仲裁规则及临时措施安排，并注意电子证据的取证方式须符合数据出境与域外取证规则；一旦进入承认与执行阶段，程序正当性将成为抗辩核心。建议企业提前评估仲裁条款的可执行性。",
-    "source": "来源：境外仲裁机构及境内法院公开信息 · 本周",
-    "title_en": "Weekly Case Watch: Cross-border Arbitration Interim Measures and Online Hearing Validity Recognized, Extraterritorial Evidence Compliance Back in Focus",
-    "summary_en": "This week's notable development concerns judicial review in cross-border commercial arbitration: an interim measure decision by an overseas arbitral institution was carefully considered by a domestic court in related litigation, while the procedural validity of online hearings received positive assessment at the recognition and enforcement stage. The takeaway is that outbound enterprises should specify the seat, arbitration rules and interim measure arrangements in contracts, and ensure that electronic evidence collection complies with data export and extraterritorial evidence rules; once recognition and enforcement proceedings begin, procedural due process will be the core of defense. Enterprises are advised to assess the enforceability of arbitration clauses in advance.",
-    "source_en": "Source: Public information from overseas arbitral institutions and domestic courts · this week"
+    "title": "本周案例观察：跨境仲裁中临时措施与仲裁地法院协助的衔接要点",
+    "summary": "本周值得关注的是跨境商事仲裁中临时保全措施的执行衔接问题。实践中，当事人向仲裁庭申请保全后，常需仲裁地或财产所在地法院协助执行，而不同法域对仲裁庭临时措施的可执行性认定不一。启示在于：出海企业应在合同争议解决条款中明确仲裁地与保全协助机制，评估资产分布地的司法协助可行性，并在争议初期同步准备法院协助申请材料，避免因程序衔接不畅导致保全落空。同时应关注《纽约公约》框架下临时措施承认执行的有限性，提前设计替代性担保安排。",
+    "source": "来源：综合主要仲裁机构规则修订与跨境仲裁实务观察 · 本周",
+    "title_en": "Case Watch: Linking Interim Measures in Cross-Border Arbitration with Court Assistance at the Seat",
+    "summary_en": "This week's focus is the enforcement interface for interim relief in cross-border commercial arbitration. In practice, after obtaining tribunal-ordered measures, parties often need court assistance at the seat or where assets are located, yet enforceability of tribunal interim measures varies across jurisdictions. The lesson for outbound enterprises is to specify the arbitral seat and interim-relief assistance mechanism in dispute-resolution clauses, assess judicial-assistance feasibility where assets sit, and prepare court-assistance filings early to avoid relief failing on procedural gaps. Parties should also note the limits of recognizing interim measures under the New York Convention framework and design alternative security arrangements in advance.",
+    "source_en": "Source: Compiled from institutional rule revisions and cross-border arbitration practice · this week"
   },
   "policy": {
-    "title": "本周政策综述：中国涉外法治与粤港澳大湾区跨境便利化举措密集落地",
-    "summary": "本周中国涉外与跨境政策延续“制度型开放”主线：一是数据跨境流动便利化在自贸试验区与粤港澳大湾区进一步扩围，负面清单与安全评估衔接机制更趋清晰；二是跨境贸易投资便利化措施加码，包括外债、跨境资金池及QFLP试点优化；三是涉外法律服务开放与粤港澳大湾区律师执业便利化持续推进，跨境商事调解与仲裁合作机制深化。对出海企业而言，合规路径更明确，但数据出境与跨境资金流动仍需逐案评估。",
-    "source": "来源：中国商务部、国家网信办及粤港澳大湾区相关部门公开信息 · 本周",
-    "title_en": "Weekly Policy Roundup: China's Foreign-related Rule of Law and GBA Cross-border Facilitation Measures Roll Out",
-    "summary_en": "This week China's foreign-related and cross-border policies continued the theme of institutional opening-up: first, cross-border data flow facilitation was further expanded in pilot free trade zones and the Guangdong-Hong Kong-Macao Greater Bay Area, with clearer linkage between negative lists and security assessments; second, cross-border trade and investment facilitation measures were strengthened, including optimization of foreign debt, cross-border cash pooling and QFLP pilots; third, opening-up of foreign-related legal services and practice facilitation for GBA lawyers continued, deepening cross-border commercial mediation and arbitration cooperation. For outbound enterprises, compliance paths are clearer, but data export and cross-border capital flows still require case-by-case assessment.",
-    "source_en": "Source: Public information from China's Ministry of Commerce, Cyberspace Administration and GBA authorities · this week"
+    "title": "本周政策综述：粤港澳大湾区跨境便利化与涉外法治服务举措持续推进",
+    "summary": "本周中国涉外与跨境政策延续便利化与法治化并进思路。粤港澳大湾区在跨境数据流动、人员往来与商事登记互认方面继续推出便利安排，前海、南沙、横琴等平台强化跨境法律服务与争议解决集聚功能。同时，涉外法治建设强调完善域外适用与反制法律工具、提升国际商事法庭与仲裁机构公信力。对出海企业而言，应关注数据出境合规路径、跨境资金与税务安排，以及利用大湾区跨境争议解决机制降低维权成本。政策红利与合规义务同步上升，需动态跟踪地方实施细则。",
+    "source": "来源：综合国务院及粤港澳大湾区相关主管部门发布 · 本周",
+    "title_en": "Policy Roundup: Greater Bay Area Cross-Border Facilitation and Foreign-Related Rule-of-Law Services Advance",
+    "summary_en": "China's foreign-related and cross-border policies this week continued along the dual track of facilitation and rule-of-law development. The Greater Bay Area rolled out further arrangements on cross-border data flows, personnel mobility and mutual recognition of business registration, while Qianhai, Nansha and Hengqin strengthened cross-border legal services and dispute-resolution clustering. Meanwhile, foreign-related rule-of-law construction emphasized improving extraterritorial application and countermeasure tools and enhancing the credibility of international commercial courts and arbitral institutions. For outbound enterprises, attention should go to data-export compliance pathways, cross-border funding and tax arrangements, and using GBA dispute-resolution mechanisms to lower enforcement costs. Policy dividends and compliance obligations are rising together, requiring dynamic tracking of local implementing rules.",
+    "source_en": "Source: Compiled from State Council and GBA competent authorities · this week"
   },
   "analysis": {
-    "title": "秦林蒿律师周度研判：合规前置与供应链韧性并重，出海企业应建立动态风险地图",
-    "summary": "秦林蒿律师周度研判：本周趋势表明，出口管制、制裁与关税工具正形成叠加效应，企业不能再以单点合规应对。建议出海企业：一是建立覆盖交易、物流、金融与数据的动态风险地图，将原产地规则与最终用户审查嵌入业务流程；二是优化合同条款，明确制裁与出口管制触发时的终止、调整及责任分配机制；三是关注粤港澳大湾区数据跨境与资金便利化政策窗口，提前布局合规架构。下周重点关注美欧涉俄转口执法动态及区域贸易协定原产地规则细化。",
-    "source": "来源：秦林蒿律师团队 · 本周",
-    "title_en": "Attorney Qin's Weekly View: Compliance Front-loading and Supply Chain Resilience, Outbound Firms Should Build Dynamic Risk Maps",
-    "summary_en": "Attorney Qin's weekly view: This week's trends show that export controls, sanctions and tariff tools are creating compounding effects, and enterprises can no longer respond with point-based compliance. Outbound enterprises are advised to: first, build dynamic risk maps covering transactions, logistics, finance and data, embedding rules of origin and end-user screening into business processes; second, optimize contract clauses to clarify termination, adjustment and liability allocation mechanisms upon sanctions or export control triggers; third, watch the GBA policy window for cross-border data and capital facilitation and plan compliance architecture in advance. Next week, focus on US and EU enforcement on Russia-related transshipment and refinement of rules of origin under regional trade agreements.",
-    "source_en": "Source: Attorney Qin Linhao's team · this week"
+    "title": "秦林蒿律师周度研判：管制协同与关税波动下的出海合规路径与下周关注",
+    "summary": "秦林蒿律师周度研判：本周趋势表明，出口管制协同化与关税工具政治化将长期并存，企业须从被动应对转向体系化合规。建议：一是建立管制清单与最终用途的动态筛查机制，覆盖经销商与转运环节；二是完善原产地与供应链溯源管理，防范反规避调查；三是在合同中嵌入管制变化、关税调整与不可抗力/情势变更条款；四是利用大湾区跨境争议解决与法律服务资源前置布局。下周重点关注：美欧涉半导体与先进计算规则更新、贸易救济调查初裁进展、以及大湾区数据跨境细则落地，建议企业提前准备应对预案。",
+    "source": "来源：秦林蒿律师团队 · 本周研判",
+    "title_en": "Attorney Qin's Weekly View: Outbound Compliance amid Coordinated Controls and Tariff Volatility",
+    "summary_en": "Attorney Qin's weekly view: this week's trends confirm that coordinated export controls and politicized tariffs will coexist for the long term, requiring enterprises to shift from reactive responses to systematic compliance. Recommendations: first, build dynamic screening of control lists and end uses covering distributors and transshipment; second, improve origin and supply-chain traceability to guard against anti-circumvention probes; third, embed control-change, tariff-adjustment and force-majeure/hardship clauses in contracts; fourth, leverage GBA cross-border dispute-resolution and legal-service resources for advance positioning. Watch next week: US-EU updates on semiconductor and advanced-computing rules, preliminary determinations in trade-remedy probes, and implementation of GBA cross-border data rules; enterprises should prepare contingency plans in advance.",
+    "source_en": "Source: Attorney Qin Linhao's team · weekly assessment"
   },
-  "weekLabel": "2026年11月30日 – 12月4日 · 本周周报",
-  "weekLabel_en": "Nov 30 – Dec 4, 2026 · Weekly Digest",
-  "issue": 49
+  "weekLabel": "2026年12月7日 – 12月11日 · 本周周报",
+  "weekLabel_en": "Dec 7 – Dec 11, 2026 · Weekly Digest",
+  "issue": 50
 }
