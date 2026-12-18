@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制全面实施在即，中国出口企业须完成数据报送与合规准备",
-    "summary": "欧盟碳边境调节机制（CBAM）过渡期将于2026年底结束，自2027年起进入正式征收阶段。钢铁、铝、水泥、化肥、电力及氢能等产品出口欧盟的中国企业，须按欧盟认可方法核算产品隐含碳排放，并接受欧盟进口商委托的第三方核查。未完成数据报送或核查不合规的货物将面临额外成本甚至无法清关。建议企业尽快建立碳数据台账，选择有资质的核查机构，并在合同中明确碳成本分担条款。",
-    "source": "来源：欧盟委员会气候行动总司及中国商务部公开信息 · 2026.12.17",
-    "title_en": "EU CBAM Moves to Full Implementation: Chinese Exporters Must Complete Data Reporting and Compliance",
-    "summary_en": "The EU Carbon Border Adjustment Mechanism (CBAM) transitional period ends in late 2026, with full levy applying from 2027. Chinese exporters of steel, aluminium, cement, fertilizers, electricity and hydrogen to the EU must calculate embedded emissions using EU-recognised methods and undergo third-party verification commissioned by EU importers. Non-compliant shipments face additional costs or customs clearance delays. Companies should establish carbon data ledgers, engage accredited verifiers, and clarify carbon cost allocation in contracts.",
-    "source_en": "Source: European Commission DG CLIMA and China MOFCOM public information · 2026.12.17"
+    "title": "欧盟碳边境调节机制全面实施在即，中国出口企业须提前布局碳数据合规",
+    "summary": "欧盟碳边境调节机制（CBAM）过渡期将于2026年底结束，2027年起进入正式征收阶段。届时，钢铁、铝、水泥、化肥、电力、氢能等产品出口欧盟须申报隐含碳排放并购买CBAM证书。中国相关出口企业面临碳排放核算、第三方核查、供应链数据追溯等合规挑战。建议企业尽快建立产品级碳足迹管理体系，与欧盟进口商明确申报责任分工，并关注欧盟认可核查机构名单，避免因数据不合规导致货物滞留或成本激增。",
+    "source": "来源：欧盟委员会气候行动总司 · 2026.12.18",
+    "title_en": "EU CBAM Set for Full Implementation: Chinese Exporters Urged to Prepare Carbon Data Compliance",
+    "summary_en": "The EU Carbon Border Adjustment Mechanism (CBAM) transitional period ends in late 2026, with definitive levy collection starting in 2027. Exporters of steel, aluminium, cement, fertilisers, electricity and hydrogen to the EU will need to declare embedded emissions and purchase CBAM certificates. Chinese exporters face compliance challenges in carbon accounting, third-party verification and supply-chain data traceability. Companies should establish product-level carbon footprint management systems, clarify reporting responsibilities with EU importers, and monitor the list of EU-accredited verifiers to avoid cargo delays or cost surges due to non-compliant data.",
+    "source_en": "Source: European Commission DG CLIMA · 2026.12.18"
   },
   "case": {
-    "title": "跨境仲裁中仲裁地法院临时措施与仲裁庭权限冲突的司法实践启示",
-    "summary": "某中国企业与欧洲供应商因设备买卖合同纠纷提交国际商会仲裁，仲裁地在新加坡。仲裁庭组成前，一方当事人向新加坡高等法院申请临时禁令，另一方则主张应优先由仲裁庭决定。新加坡法院依据《国际仲裁法》及UNCITRAL示范法原则，认定在仲裁庭尚未组成时法院有权采取必要临时措施，但须审查仲裁协议是否排除法院干预。该案提示中国企业：仲裁条款应明确临时措施安排，并在争议初期及时评估向仲裁地法院或仲裁庭申请保全的路径。",
-    "source": "来源：新加坡高等法院公开判例综述及国际商会仲裁实践 · 2026年",
-    "title_en": "Court-Ordered Interim Measures vs. Tribunal Authority in Cross-Border Arbitration: Practical Lessons",
-    "summary_en": "A Chinese company and a European supplier submitted a equipment sales dispute to ICC arbitration seated in Singapore. Before the tribunal was constituted, one party sought an interim injunction from the Singapore High Court, while the other argued the tribunal should decide first. Applying the International Arbitration Act and UNCITRAL Model Law principles, the court held it may grant necessary interim measures before constitution, subject to review of whether the arbitration agreement excludes court intervention. Chinese companies should clarify interim measures in arbitration clauses and assess early whether to seek relief from the seat court or tribunal.",
-    "source_en": "Source: Singapore High Court published case summaries and ICC arbitration practice · 2026"
+    "title": "跨境货物买卖合同纠纷仲裁案：不可抗力条款适用与通知义务的司法审查",
+    "summary": "某中国出口商与欧洲买方因疫情后供应链中断引发交货延迟争议，提交国际仲裁。仲裁庭认定，出口商虽遭遇上游工厂停工，但未在合同约定期限内发出不可抗力通知，且未采取合理替代措施，故不支持其免责主张。裁决强调，不可抗力条款的适用须严格遵循通知程序与减损义务，否则即使客观障碍存在，亦可能承担违约责任。该案提示出海企业：合同中应明确不可抗力通知时限、证明文件要求及替代履行安排，并在事件发生后及时书面留痕。",
+    "source": "来源：国际商事仲裁实践观察 · 2026.12",
+    "title_en": "Cross-Border Sale Contract Arbitration: Force Majeure Notice and Mitigation Under Scrutiny",
+    "summary_en": "A Chinese exporter and a European buyer disputed delayed delivery following post-pandemic supply chain disruptions, referring the matter to international arbitration. The tribunal held that although the exporter faced upstream factory shutdowns, it failed to issue a force majeure notice within the contractual deadline and did not take reasonable alternative measures, rejecting its exemption claim. The award underscores that force majeure clauses require strict compliance with notice procedures and mitigation duties; even where objective obstacles exist, liability may still arise. Exporters should specify notice deadlines, evidentiary requirements and substitute-performance arrangements in contracts, and document events in writing promptly.",
+    "source_en": "Source: International Commercial Arbitration Practice Review · Dec 2026"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动便利化措施扩展，涉外企业合规路径进一步明确",
-    "summary": "粤港澳大湾区在数据跨境流动领域持续推出便利化安排，近期进一步扩展了适用行业与场景范围，涵盖跨境贸易、供应链管理及金融服务等。相关机制允许符合条件的企业通过标准合同、认证或安全评估等路径实现数据出境，并简化了大湾区内地城市与港澳之间的数据流动程序。企业应结合自身数据类型与业务场景，选择适当的合规路径，建立数据分类分级台账，并关注行业主管部门的最新指引。",
-    "source": "来源：广东省及粤港澳大湾区相关主管部门公开政策信息 · 2026年12月",
-    "title_en": "Greater Bay Area Expands Cross-Border Data Flow Facilitation, Clarifying Compliance Paths for Foreign-Related Enterprises",
-    "summary_en": "The Guangdong-Hong Kong-Macao Greater Bay Area continues to roll out facilitation arrangements for cross-border data flows, recently expanding applicable industries and scenarios to cover cross-border trade, supply chain management and financial services. Eligible enterprises may transfer data abroad via standard contracts, certification or security assessment, with simplified procedures between mainland GBA cities and Hong Kong/Macao. Companies should select appropriate compliance paths based on data types and business scenarios, maintain data classification ledgers, and monitor latest sectoral guidance.",
-    "source_en": "Source: Public policy information from Guangdong and GBA authorities · December 2026"
+    "title": "粤港澳大湾区跨境数据流动便利化措施落地，涉外企业数据出境合规路径进一步明晰",
+    "summary": "近期，粤港澳大湾区在跨境数据流动领域推出便利化安排，针对科研、金融、医疗等特定场景建立数据出境安全评估绿色通道，并探索“白名单”机制。对于在大湾区设有分支机构的出海企业，数据出境合规路径更加多元：可通过安全评估、标准合同、认证等方式满足监管要求。企业应结合业务场景梳理数据资产，区分重要数据与个人信息，利用大湾区试点政策优化跨境传输架构，同时保留完整的合规文档以备监管核查。",
+    "source": "来源：国家网信办及广东省相关部门 · 2026.12",
+    "title_en": "Greater Bay Area Cross-Border Data Flow Facilitation Measures Clarify Compliance Paths for Foreign-Oriented Enterprises",
+    "summary_en": "Recent facilitation arrangements in the Guangdong-Hong Kong-Macao Greater Bay Area have introduced green channels for cross-border data security assessments in specific scenarios such as research, finance and healthcare, alongside exploration of a 'whitelist' mechanism. For outbound enterprises with branches in the GBA, compliance paths for data export have become more diversified: security assessments, standard contracts and certification are available to meet regulatory requirements. Companies should map data assets by business scenario, distinguish important data from personal information, leverage GBA pilot policies to optimise cross-border transfer architecture, and retain complete compliance documentation for regulatory inspection.",
+    "source_en": "Source: Cyberspace Administration of China and Guangdong authorities · Dec 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：出口管制与制裁风险升级背景下，中国企业应建立动态合规筛查机制",
-    "summary": "秦林蒿律师研判：当前主要经济体出口管制与制裁规则更新频繁，涉及实体清单、最终用户审查及再出口限制等多重维度。中国企业若仅依赖静态合同审查，难以应对交易对手或物项被列入清单的动态风险。建议企业建立交易前、交易中、交易后的全流程筛查机制，将最终用户与最终用途核查嵌入销售流程，并在合同中设置合规陈述保证、终止权及责任分配条款。同时应保留完整筛查记录，以便在监管问询时证明已尽合理注意义务。",
-    "source": "来源：秦林蒿律师团队实务观察 · 2026.12.17",
-    "title_en": "Attorney Qin's view: With Rising Export Control and Sanctions Risks, Chinese Companies Should Build Dynamic Compliance Screening Mechanisms",
-    "summary_en": "Attorney Qin's view: Major economies are frequently updating export control and sanctions rules covering entity lists, end-user reviews and re-export restrictions. Relying solely on static contract review leaves Chinese companies exposed to dynamic risks when counterparties or items are listed. Companies should establish pre-transaction, in-transaction and post-transaction screening mechanisms, embed end-user and end-use checks into sales processes, and include compliance representations, termination rights and liability allocation clauses in contracts. Complete screening records should be retained to demonstrate reasonable due diligence in regulatory inquiries.",
-    "source_en": "Source: Practical observations by Attorney Qin Linhao's team · 2026.12.17"
+    "title": "秦林蒿律师研判：出口管制与制裁风险升级，企业须建立全链条合规筛查机制",
+    "summary": "秦林蒿律师研判：当前国际出口管制与制裁规则呈现域外效力扩张、清单更新频繁、执法力度加大的趋势。中国出海企业面临的风险已从单一交易审查扩展至供应链全链条，包括最终用户、最终用途、转运路径及金融结算环节。建议企业建立常态化合规筛查机制：对交易对手进行制裁名单与出口管制清单比对，在合同中嵌入合规陈述与保证条款，明确因管制变化导致的履约调整机制，并保留筛查记录。同时，关注中国《反外国制裁法》及阻断规则，平衡多法域合规义务，避免陷入被动。",
+    "source": "来源：律连全球 · iGlobal Law 律师团队 · 2026.12.18",
+    "title_en": "Attorney Qin's view: Escalating Export Control and Sanctions Risks Require Full-Chain Compliance Screening",
+    "summary_en": "Attorney Qin's view: International export control and sanctions rules are increasingly characterised by extraterritorial expansion, frequent list updates and intensified enforcement. Risks for Chinese outbound enterprises have expanded from single-transaction review to the entire supply chain, including end-users, end-uses, transshipment routes and financial settlement. Companies should establish routine compliance screening mechanisms: compare counterparties against sanctions lists and export control lists, embed compliance representations and warranties in contracts, clarify performance adjustment mechanisms for regulatory changes, and retain screening records. Meanwhile, monitor China's Anti-Foreign Sanctions Law and blocking rules to balance multi-jurisdictional obligations and avoid被动.",
+    "source_en": "Source: iGlobal Law Legal Team · 2026.12.18"
   },
-  "dateLabel": "2026年12月17日 · 星期四",
-  "dateLabel_en": "Thursday, December 17, 2026",
-  "issue": 351
+  "dateLabel": "2026年12月18日 · 星期五",
+  "dateLabel_en": "Friday, December 18, 2026",
+  "issue": 352
 }
