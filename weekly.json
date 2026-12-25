@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧美对华贸易工具持续加码，供应链合规与关税成本双线承压",
-    "summary": "本周国际经贸主线仍围绕美欧对华经贸限制展开：美国在半导体、关键矿产及涉俄转口领域延续高压执法，欧盟则推进反补贴调查与碳边境调节机制（CBAM）过渡期合规。多国海关与执法机构加强原产地、最终用户及转运审查，企业面临关税成本上升与合规风险叠加。趋势上，贸易工具正从单一关税向“关税+出口管制+制裁+供应链尽调”组合演进，出海企业需将合规前置到采购与物流环节，并建立跨法域风险地图。",
-    "source": "来源：美国商务部BIS、欧盟委员会、WTO及主要财经媒体综合 · 本周",
-    "title_en": "US and EU Tighten Trade Tools on China; Supply Chain Compliance and Tariff Costs Under Dual Pressure",
-    "summary_en": "This week's international trade agenda remained dominated by US and EU restrictions on China: the US continued high-pressure enforcement in semiconductors, critical minerals and Russia-related transshipment, while the EU advanced anti-subsidy investigations and CBAM transitional compliance. Customs and enforcement agencies in multiple jurisdictions intensified origin, end-user and transshipment reviews, leaving companies exposed to rising tariff costs and overlapping compliance risks. The trend is clear: trade tools are evolving from tariffs alone into a combination of tariffs, export controls, sanctions and supply chain due diligence. Chinese outbound enterprises should embed compliance into procurement and logistics and build a cross-jurisdictional risk map.",
-    "source_en": "Source: US BIS, European Commission, WTO and major financial media (week in review) · this week"
+    "title": "本周全球经贸管制主线：美欧对华技术限制再收紧，供应链合规压力陡增",
+    "summary": "本周国际经贸管制呈现三大趋势：一是美国进一步扩大对华半导体、人工智能领域出口管制范围，并施压盟友跟进；二是欧盟碳边境调节机制（CBAM）过渡期规则细化，对进口商数据申报提出更高要求；三是多国强化供应链尽职调查立法，要求企业追溯原材料来源。整体看，管制工具从关税向技术、数据、环境多维延伸，中国出海企业面临合规成本上升与供应链重构双重压力，需提前布局多元化市场与本地化合规体系。",
+    "source": "来源：综合美国商务部、欧盟委员会及主要经济体贸易主管部门公开信息 · 本周",
+    "title_en": "Weekly Global Trade Control Update: US and EU Tighten Tech Restrictions, Supply Chain Compliance Pressure Mounts",
+    "summary_en": "This week's international trade controls show three trends: first, the US further expanded export controls on semiconductors and AI to China and pressed allies to follow; second, the EU refined CBAM transitional rules, imposing higher data reporting requirements on importers; third, multiple countries strengthened supply chain due diligence legislation, requiring traceability of raw materials. Overall, control tools are extending from tariffs to technology, data and environment, raising compliance costs and forcing supply chain restructuring for Chinese outbound companies, which need to diversify markets and build local compliance systems in advance.",
+    "source_en": "Source: Compiled from public information of the US Department of Commerce, European Commission and major trade authorities · this week"
   },
   "case": {
-    "title": "跨境仲裁中“送达瑕疵”与“公共政策”抗辩：某中资企业海外裁决承认执行案启示",
-    "summary": "本周一则跨境仲裁裁决承认与执行案例引发关注：某中资企业在境外仲裁中因未有效收到仲裁通知，在承认与执行阶段提出送达瑕疵及公共政策抗辩。法院强调，仲裁程序正当通知是承认执行的核心审查点，但当事人须在仲裁程序中及时提出异议，否则可能被视为放弃。启示：出海企业应在合同中明确送达地址与电子送达条款，指定境内接收人，并在收到任何仲裁通知后第一时间保留证据、提出程序异议，避免在执行阶段陷入被动。",
-    "source": "来源：相关法院公开裁判要旨及仲裁机构案例综述 · 本周",
-    "title_en": "Service Defects and Public Policy Defenses in Cross-Border Arbitration: Lessons from a Chinese Company's Recognition and Enforcement Case",
-    "summary_en": "A cross-border arbitration recognition and enforcement case drew attention this week: a Chinese company, claiming it had not been validly notified of arbitration, raised service-defect and public-policy defenses at the enforcement stage. The court stressed that proper notice of arbitration proceedings is a core review point for recognition and enforcement, but a party must raise objections promptly during the arbitration; otherwise, it may be deemed to have waived them. Takeaway: outbound enterprises should specify service addresses and electronic service clauses in contracts, designate domestic recipients, and preserve evidence and raise procedural objections immediately upon any arbitration notice to avoid being caught off guard at the enforcement stage.",
-    "source_en": "Source: Publicly available court reasoning and arbitration institution case review · this week"
+    "title": "本周案例启示：跨境仲裁中电子证据效力获认可，中国企业需规范数据留存",
+    "summary": "本周某国际仲裁机构公布的一起涉华货物买卖合同纠纷中，仲裁庭采纳了中方企业提交的电子邮件及即时通讯记录作为关键证据，认定对方违约。该案凸显电子证据在跨境争议中的重要性，但也暴露出部分企业数据留存不规范、证据链不完整的问题。启示：出海企业应建立合同履行全流程电子档案管理制度，确保邮件、聊天记录、物流单据等可追溯、可验证，并在争议初期及时固定证据，以应对跨境仲裁中的举证挑战。",
+    "source": "来源：国际仲裁机构公开案例摘要 · 本周",
+    "title_en": "Case Insight: Electronic Evidence Recognized in Cross-Border Arbitration, Chinese Firms Urged to Standardize Data Retention",
+    "summary_en": "In a China-related sales contract dispute published by an international arbitration institution this week, the tribunal accepted emails and instant messaging records submitted by the Chinese party as key evidence and found the counterparty in breach. The case highlights the importance of electronic evidence in cross-border disputes but also exposes problems such as non-standard data retention and incomplete evidence chains. Lesson: outbound companies should establish a full-process electronic archive management system for contract performance, ensure emails, chat records and logistics documents are traceable and verifiable, and promptly secure evidence at the early stage of disputes to meet evidentiary challenges in cross-border arbitration.",
+    "source_en": "Source: Public case summary of an international arbitration institution · this week"
   },
   "policy": {
-    "title": "中国涉外法治与粤港澳大湾区跨境便利化政策密集落地，合规与服务双轮驱动",
-    "summary": "本周中国涉外法治建设与粤港澳大湾区跨境政策持续发力：有关部门推进涉外仲裁与调解衔接、跨境数据流动便利化及贸易外汇收支便利化试点，大湾区在跨境执业、商事登记、知识产权保护等方面推出便利措施。政策取向明确：一方面通过制度型开放降低跨境交易成本，另一方面强化出口管制、反制裁与数据合规要求。企业应关注大湾区试点政策红利，同时同步完善数据出境、出口管制内控与跨境争议解决条款。",
-    "source": "来源：中国商务部、司法部、粤港澳大湾区相关主管部门公开信息 · 本周",
-    "title_en": "China's Foreign-Related Rule of Law and GBA Cross-Border Facilitation Policies Accelerate, Driven by Compliance and Services",
-    "summary_en": "This week saw continued momentum in China's foreign-related rule of law and Greater Bay Area cross-border policies: authorities advanced linkages between foreign-related arbitration and mediation, facilitation pilots for cross-border data flows and trade foreign-exchange settlement, and the GBA introduced convenience measures on cross-border practice, commercial registration and IP protection. The policy direction is clear: institutional opening reduces cross-border transaction costs, while export control, anti-sanctions and data compliance requirements are strengthened. Enterprises should capture GBA pilot dividends while improving data export, export-control internal controls and cross-border dispute resolution clauses.",
-    "source_en": "Source: Public information from China's Ministry of Commerce, Ministry of Justice and GBA authorities · this week"
+    "title": "本周中国涉外政策综述：大湾区跨境数据流动便利化再提速，企业合规路径更清晰",
+    "summary": "本周中国涉外政策聚焦粤港澳大湾区跨境数据流动与贸易便利化。有关部门进一步明确数据出境安全评估的适用场景与豁免情形，为跨境金融、跨境电商等业务提供更清晰指引；同时，大湾区推出跨境贸易投资高水平开放试点新举措，简化外汇登记与结算流程。整体看，政策在“促便利”与“防风险”间寻求平衡，为出海企业利用大湾区平台开展跨境业务提供了更稳定的制度预期，但企业仍需关注数据分类分级与合规申报义务。",
+    "source": "来源：国家网信办、广东省及大湾区相关部门公开政策信息 · 本周",
+    "title_en": "China Policy Roundup: Greater Bay Area Cross-Border Data Flow Facilitation Accelerates, Compliance Path Clearer",
+    "summary_en": "This week's China foreign-related policies focused on cross-border data flows and trade facilitation in the Guangdong-Hong Kong-Macao Greater Bay Area. Authorities further clarified the applicable scenarios and exemptions for data export security assessments, providing clearer guidance for cross-border finance and e-commerce; meanwhile, the GBA launched new pilot measures for high-level opening in cross-border trade and investment, simplifying foreign exchange registration and settlement. Overall, policies seek a balance between facilitation and risk prevention, offering more stable institutional expectations for outbound companies using the GBA platform, though data classification and compliance filing obligations remain key.",
+    "source_en": "Source: Public policy information from the Cyberspace Administration of China, Guangdong Province and GBA authorities · this week"
   },
   "analysis": {
-    "title": "秦林蒿律师周度研判：合规前置与争议解决条款升级，是出海企业下周必修课",
-    "summary": "秦林蒿律师周度研判：本周主线显示，贸易管制、制裁与关税工具正组合化、常态化，企业不能再以“事后应对”处理合规。建议出海企业：一、梳理供应链原产地、最终用户与转运路径，建立跨法域风险地图；二、在合同中升级送达、仲裁地与准据法条款，明确电子送达与程序异议机制；三、关注大湾区数据出境与外汇便利化试点，同步完善数据合规内控。下周重点关注美欧新增清单与执法动态、CBAM过渡期申报要求，以及跨境仲裁执行的最新裁判倾向。",
-    "source": "来源：律连全球编辑部 · 秦林蒿律师周度研判 · 本周",
-    "title_en": "Attorney Qin's Weekly View: Front-Loading Compliance and Upgrading Dispute Resolution Clauses Are Must-Dos for Outbound Enterprises Next Week",
-    "summary_en": "Attorney Qin's weekly view: This week's developments show that trade controls, sanctions and tariffs are increasingly deployed as a combined and常态化 toolkit; companies can no longer treat compliance as an after-the-fact matter. Outbound enterprises are advised to: (1) map supply chain origin, end-user and transshipment routes and build a cross-jurisdictional risk map; (2) upgrade contract clauses on service, arbitration seat and governing law, specifying electronic service and procedural objection mechanisms; (3) monitor GBA pilots on cross-border data and foreign exchange facilitation while improving data compliance controls. Next week, watch new US/EU listing and enforcement updates, CBAM transitional reporting requirements, and emerging judicial trends in cross-border arbitration enforcement.",
-    "source_en": "Source: iGlobal Law Editorial Desk · Attorney Qin's Weekly View · this week"
+    "title": "秦林蒿律师周度研判：管制升级与数据合规并行，出海企业应构建“双线防御”体系",
+    "summary": "秦林蒿律师周度研判：本周趋势显示，外部管制压力与内部合规要求同步上升，出海企业需构建“双线防御”：一线是供应链与市场多元化，降低对单一市场和技术依赖；二线是数据与证据合规，完善跨境数据流动评估和电子档案管理。建议企业下周重点排查：出口管制清单敏感物项、CBAM数据申报准备、跨境数据传输合同条款及仲裁证据留存机制。下周关注美欧对华管制细则落地及大湾区数据出境新规操作指引。",
+    "source": "来源：律连全球 · iGlobal Law 编辑部 · 本周",
+    "title_en": "Attorney Qin's Weekly View: Dual Defense System Needed as Export Controls and Data Compliance Tighten",
+    "summary_en": "Attorney Qin's weekly view: This week's trends show external control pressure and internal compliance requirements rising simultaneously, requiring outbound companies to build a 'dual defense': one line is supply chain and market diversification to reduce reliance on single markets and technologies; the other is data and evidence compliance, improving cross-border data flow assessments and electronic archive management. Companies should prioritize checks next week on sensitive items under export control lists, CBAM data reporting preparation, cross-border data transfer contract clauses and arbitration evidence retention. Watch next week for implementation details of US-EU controls on China and operational guidelines for GBA data export rules.",
+    "source_en": "Source: iGlobal Law Editorial Desk · this week"
   },
-  "weekLabel": "2026年12月14日 – 12月18日 · 本周周报",
-  "weekLabel_en": "Dec 14 – Dec 18, 2026 · Weekly Digest",
-  "issue": 51
+  "weekLabel": "2026年12月21日 – 12月25日 · 本周周报",
+  "weekLabel_en": "Dec 21 – Dec 25, 2026 · Weekly Digest",
+  "issue": 52
 }
