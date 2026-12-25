@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制全面实施在即，中国出口企业须完成CBAM合规准备",
-    "summary": "欧盟碳边境调节机制（CBAM）过渡期将于2026年底结束，2027年起进入正式征收阶段。钢铁、铝、水泥、化肥、电力、氢等高碳产品出口商须按欧盟规则核算产品隐含碳排放，并购买CBAM证书。中国相关出口企业需尽快建立产品级碳数据管理体系，核实欧盟进口商申报要求，并评估供应链脱碳成本。未合规申报可能导致货物滞留或额外费用，建议企业提前与欧盟客户对接数据接口，必要时引入第三方核查。",
-    "source": "来源：欧盟委员会CBAM法规动态 · 2026.12.24",
-    "title_en": "EU CBAM Enters Full Force Soon: Chinese Exporters Must Prepare for Carbon Compliance",
-    "summary_en": "The EU Carbon Border Adjustment Mechanism (CBAM) transitional period ends at the close of 2026, with full financial obligations commencing in 2027. Exporters of steel, aluminium, cement, fertilisers, electricity and hydrogen must calculate embedded emissions under EU rules and purchase CBAM certificates. Chinese exporters should urgently build product-level carbon data systems, verify EU importer declaration requirements, and assess supply-chain decarbonisation costs. Non-compliance may result in customs delays or additional charges. Companies are advised to align data interfaces with EU customers early and, where necessary, engage third-party verifiers.",
-    "source_en": "Source: European Commission CBAM regulatory updates · 2026.12.24"
+    "title": "欧盟碳边境调节机制全面实施首年：中国出口企业面临碳成本转嫁与数据合规双重考验",
+    "summary": "2026年12月25日，欧盟碳边境调节机制（CBAM）进入全面实施阶段已近一年。根据过渡期后规则，进口商须就钢铁、铝、水泥、化肥、电力及氢等产品申报隐含碳排放并购买CBAM证书。中国出口企业面临两大挑战：一是上游供应商碳数据核算与核查成本高企，二是欧盟进口商普遍将碳成本转嫁至采购价格。建议企业尽快建立产品级碳足迹台账，选择经欧盟认可的核查机构，并在合同中明确碳成本分担与数据提供义务，同时关注欧盟对间接排放核算规则的后续调整。",
+    "source": "来源：欧盟委员会CBAM过渡期实施报告及公开规则 · 2026.12.25",
+    "title_en": "First Full Year of EU CBAM: Chinese Exporters Face Dual Pressure on Carbon Costs and Data Compliance",
+    "summary_en": "As of 25 December 2026, the EU Carbon Border Adjustment Mechanism (CBAM) has been in full operation for nearly a year. Importers must now declare embedded emissions and purchase CBAM certificates for iron and steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters face two pressures: high costs for calculating and verifying upstream carbon data, and EU importers passing carbon costs back into procurement prices. Companies should build product-level carbon footprint ledgers, engage EU-accredited verifiers, and clarify carbon-cost sharing and data-provision duties in contracts, while monitoring forthcoming adjustments to indirect-emission rules.",
+    "source_en": "Source: European Commission CBAM implementation reports and published rules · 2026.12.25"
   },
   "case": {
-    "title": "跨境仲裁裁决承认与执行：法院明确公共政策抗辩的严格适用标准",
-    "summary": "近期一宗涉及中外企业的国际商事仲裁裁决承认与执行案中，法院重申《纽约公约》下公共政策抗辩应作严格解释，仅限违反法院地国根本性法律原则或重大公共利益的情形，不能以国内法差异为由拒绝执行。该案提示出海企业：仲裁条款应明确仲裁地、适用规则与语言；败诉方以公共政策为由拖延执行的空间有限；胜诉方应提前调查被申请人资产分布，选择有利执行地。建议企业在跨境合同中优先选择《纽约公约》缔约国仲裁地，并保留完整送达与程序记录。",
-    "source": "来源：最高人民法院涉外民商事审判动态 · 2026年",
-    "title_en": "Cross-Border Arbitration Enforcement: Court Clarifies Strict Standards for Public Policy Defence",
-    "summary_en": "In a recent case concerning the recognition and enforcement of an international commercial arbitral award involving Chinese and foreign parties, the court reaffirmed that the public policy defence under the New York Convention must be interpreted narrowly, limited to violations of fundamental legal principles or vital public interests of the forum state, and cannot be invoked merely on grounds of differences in domestic law. The case offers practical lessons: arbitration clauses should specify seat, rules and language; losing parties have limited room to delay enforcement on public policy grounds; prevailing parties should map the respondent's assets in advance and choose favourable enforcement jurisdictions. Companies are advised to select seats in New York Convention states and maintain complete records of service and procedure.",
-    "source_en": "Source: SPC foreign-related civil and commercial adjudication updates · 2026"
+    "title": "跨境货物买卖合同纠纷仲裁案：质量异议期与检验条款的效力认定",
+    "summary": "某中国出口商与欧洲买家因一批工业零部件质量争议提交国际仲裁。合同约定“货到目的港后30日内提出质量异议”，买家在收货后第45日才发出书面异议并拒付尾款。仲裁庭认为，该异议期条款系双方真实意思表示，且不违反适用法强制性规定，买家逾期未提异议视为货物符合约定，但考虑到部分货物存在隐蔽瑕疵，裁决出口商承担部分减价责任。本案提示：跨境合同中应明确检验标准、异议期限及逾期后果，并区分表面瑕疵与隐蔽瑕疵的救济路径；同时注意仲裁条款与适用法的衔接，避免因程序性期限约定不明导致权利丧失。",
+    "source": "来源：国际商事仲裁实践综述 · 2026.12",
+    "title_en": "Cross-Border Sales Arbitration: Validity of Quality Objection Periods and Inspection Clauses",
+    "summary_en": "A Chinese exporter and a European buyer submitted a quality dispute over industrial components to international arbitration. The contract required quality objections within 30 days of arrival at the port of destination; the buyer objected on day 45 and withheld the balance. The tribunal held the objection period valid and enforceable, treating the goods as conforming absent timely objection, but awarded a partial price reduction for latent defects. The case highlights the need to specify inspection standards, objection deadlines and consequences of late notice, to distinguish patent from latent defects, and to align arbitration clauses with governing law to avoid losing rights through unclear procedural deadlines.",
+    "source_en": "Source: Review of international commercial arbitration practice · December 2026"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动便利化措施扩展，企业数据出境合规路径进一步明晰",
-    "summary": "粤港澳大湾区近期进一步扩展跨境数据流动便利化安排，覆盖更多行业与场景，允许符合条件的企业在安全评估、标准合同、认证等路径之外，通过大湾区专属便利通道实现数据有序跨境。政策强调数据分类分级、个人信息保护影响评估及出境记录留存。对跨境电商、金融科技、供应链管理企业而言，应借此梳理数据资产地图，区分重要数据与一般数据，完善合同与告知同意机制，并关注行业主管部门的具体申报指引，避免因路径选择不当引发合规风险。",
-    "source": "来源：国家网信办及广东省相关部门政策动态 · 2026年",
-    "title_en": "Greater Bay Area Cross-Border Data Flow Facilitation Expanded, Clarifying Compliance Paths for Enterprises",
-    "summary_en": "The Greater Bay Area has further expanded its cross-border data flow facilitation arrangements to cover more industries and scenarios, allowing eligible enterprises to transfer data across the border through a dedicated GBA channel in addition to security assessment, standard contracts and certification. The policy emphasises data classification and grading, personal information protection impact assessments, and retention of transfer records. For e-commerce, fintech and supply-chain companies, this is an opportunity to map data assets, distinguish important from general data, refine contractual and consent mechanisms, and follow sector-specific filing guidance to avoid compliance risks arising from inappropriate pathway selection.",
-    "source_en": "Source: Cyberspace Administration of China and Guangdong provincial policy updates · 2026"
+    "title": "粤港澳大湾区跨境数据流动便利化新举措：涉外企业数据出境合规路径进一步明晰",
+    "summary": "2026年12月，粤港澳大湾区在跨境数据流动领域推出便利化安排，进一步明确科研、金融、贸易等场景下数据出境的安全评估、标准合同与认证路径适用边界，并探索“白名单”机制与负面清单管理。对出海企业而言，这意味着向港澳及境外传输客户信息、供应链数据时有了更清晰的合规预期。建议企业梳理数据资产地图，区分重要数据与个人信息，优先适用标准合同备案，同时关注行业主管部门发布的场景指引，避免以“业务必需”为由规避安全评估义务。",
+    "source": "来源：粤港澳大湾区跨境数据流动政策动态 · 2026.12",
+    "title_en": "Greater Bay Area Eases Cross-Border Data Flows: Clearer Compliance Paths for Foreign-Related Enterprises",
+    "summary_en": "In December 2026, the Guangdong-Hong Kong-Macao Greater Bay Area introduced facilitation measures for cross-border data flows, clarifying the boundaries of security assessment, standard contracts and certification for data exports in research, finance and trade scenarios, and exploring whitelist and negative-list approaches. For outbound enterprises, this provides clearer compliance expectations when transferring customer information and supply-chain data to Hong Kong, Macao and overseas. Companies should map data assets, distinguish important data from personal information, prioritise standard-contract filing, and follow sector-specific guidance rather than relying on a broad 'business necessity' justification to avoid security assessment.",
+    "source_en": "Source: Greater Bay Area cross-border data flow policy updates · December 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：出口管制与制裁风险上升，企业应建立动态合规筛查机制",
-    "summary": "秦林蒿律师研判：当前多国出口管制与制裁清单更新频繁，中国出海企业面临交易对手、最终用户及物项用途的多重筛查压力。建议企业建立动态合规筛查机制：签约前对客户及最终用户进行名单比对与股权穿透；在合同中嵌入出口管制与制裁陈述保证、终止权及责任限制条款；对敏感物项保留最终用途证明与物流记录；定期培训业务与财务团队。尤其注意转口贸易与第三国中转环节的穿透风险，避免因忽视间接交易而触发处罚。合规不是一次性审查，而是持续管理。",
-    "source": "来源：律连全球编辑部 · 2026.12.24",
-    "title_en": "Attorney Qin's view: Rising Export Control and Sanctions Risks Require Dynamic Compliance Screening",
-    "summary_en": "Attorney Qin's view: With export control and sanctions lists updated frequently across jurisdictions, Chinese companies expanding abroad face mounting pressure to screen counterparties, end users and end uses. Companies should build a dynamic compliance screening mechanism: conduct list matching and ownership penetration before signing; embed export control and sanctions representations, termination rights and liability caps in contracts; retain end-use certificates and logistics records for sensitive items; and train commercial and finance teams regularly. Particular attention should be paid to transshipment and third-country routing risks, so that indirect transactions do not trigger penalties. Compliance is not a one-off review but an ongoing management process.",
-    "source_en": "Source: iGlobal Law Editorial Desk · 2026.12.24"
+    "title": "秦林蒿律师研判：供应链尽职调查义务升级，出海企业应将合规嵌入采购合同",
+    "summary": "秦林蒿律师研判：随着欧盟企业可持续发展尽职调查指令及多国供应链合规要求逐步落地，中国出海企业正被上游客户要求提供人权、环境与劳工方面的尽职调查证明。实务中，许多企业仅在客户催问时临时补材料，风险敞口大。建议将合规义务前置：在采购合同中加入供应商行为准则、审计配合条款与数据提供义务；建立分级供应商台账，对高风险环节开展年度评估；保留尽调记录以备客户核查与监管问询。合规不是成本，而是进入高端供应链的准入证。",
+    "source": "来源：律连全球编辑部 · 2026.12.25",
+    "title_en": "Attorney Qin's view: Rising Supply-Chain Due Diligence Duties Require Embedding Compliance in Procurement Contracts",
+    "summary_en": "Attorney Qin's view: As the EU Corporate Sustainability Due Diligence Directive and similar supply-chain rules take effect, Chinese outbound enterprises are increasingly asked by upstream customers to evidence human-rights, environmental and labour due diligence. In practice, many firms scramble to produce documents only when pressed, leaving wide risk exposure. Compliance should be front-loaded: incorporate supplier codes of conduct, audit-cooperation clauses and data-provision duties into procurement contracts; maintain tiered supplier registers with annual assessments of high-risk links; and retain due-diligence records for customer verification and regulatory inquiries. Compliance is not a cost but a passport into high-end supply chains.",
+    "source_en": "Source: iGlobal Law Editorial Desk · 2026.12.25"
   },
-  "dateLabel": "2026年12月24日 · 星期四",
-  "dateLabel_en": "Thursday, December 24, 2026",
-  "issue": 358
+  "dateLabel": "2026年12月25日 · 星期五",
+  "dateLabel_en": "Friday, December 25, 2026",
+  "issue": 359
 }
