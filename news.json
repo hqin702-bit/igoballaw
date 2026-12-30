@@ -1,37 +1,37 @@
 {
   "focus": {
-    "title": "欧盟碳边境调节机制全面实施，中国出口企业面临碳成本合规新挑战",
-    "summary": "2026年1月1日起，欧盟碳边境调节机制（CBAM）结束过渡期进入正式实施阶段，涵盖钢铁、铝、水泥、化肥、电力、氢能等产品。中国出口商须向欧盟进口商提供经核查的嵌入碳排放数据，否则将面临高额碳成本。企业需尽快建立产品级碳核算体系，完善供应链数据收集，并评估在欧盟境内设立合规主体的必要性。",
-    "source": "来源：欧盟委员会公告 · 2026.12.29",
-    "title_en": "EU CBAM Enters Full Force: Chinese Exporters Face New Carbon Cost Compliance Challenges",
-    "summary_en": "From January 1, 2026, the EU Carbon Border Adjustment Mechanism (CBAM) moves from transitional to definitive phase, covering steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters must provide verified embedded emissions data to EU importers or face significant carbon costs. Companies should establish product-level carbon accounting, strengthen supply chain data collection, and assess the need for an EU-based compliance entity.",
-    "source_en": "Source: European Commission Announcement · 2026.12.29"
+    "title": "欧盟碳边境调节机制全面实施，中国出口企业面临首轮碳成本核算与申报合规考验",
+    "summary": "2026年12月30日，欧盟碳边境调节机制（CBAM）结束过渡期进入全面实施阶段，覆盖钢铁、铝、水泥、化肥、电力及氢等高碳产品。中国出口企业须按欧盟认可的排放核算方法提交产品隐含碳排放数据，并购买相应CBAM证书。未合规申报将面临高额罚则及货物清关受阻风险。建议企业立即核查供应链碳数据可追溯性，完善原产地与排放报告体系，并与欧盟进口商明确成本分担与单证责任。",
+    "source": "来源：欧盟委员会CBAM过渡期实施报告及中国商务部贸易救济局提示 · 2026.12.30",
+    "title_en": "EU CBAM Enters Full Implementation: Chinese Exporters Face First Round of Carbon Cost Accounting and Declaration Compliance",
+    "summary_en": "On 30 December 2026, the EU Carbon Border Adjustment Mechanism (CBAM) moves from its transitional phase into full implementation, covering carbon-intensive goods such as steel, aluminium, cement, fertilisers, electricity and hydrogen. Chinese exporters must submit embedded emissions data calculated under EU-recognised methodologies and purchase corresponding CBAM certificates. Non-compliance exposes companies to substantial penalties and customs clearance delays. Exporters should immediately verify supply-chain carbon data traceability, strengthen origin and emissions reporting systems, and clarify cost-sharing and document responsibilities with EU importers.",
+    "source_en": "Source: European Commission CBAM implementation reports and MOFCOM Trade Remedy Bureau guidance · 2026.12.30"
   },
   "case": {
-    "title": "国际商事仲裁中跨境证据开示冲突：香港仲裁庭命令与内地数据出境合规的平衡",
-    "summary": "近期一宗涉港仲裁案件中，仲裁庭依据香港仲裁条例命令内地企业披露存储于内地的业务数据，企业以数据出境安全评估未通过为由抗辩。仲裁庭认为，当事人应在仲裁协议中预先约定数据合规安排，否则不得以国内法限制为由拒绝履行披露义务。此案提示跨境交易方应在合同中明确数据跨境传输与证据开示的合规路径。",
-    "source": "来源：香港国际仲裁中心案例评析 · 2026.11",
-    "title_en": "Cross-Border Evidence Disclosure Conflicts in International Arbitration: Balancing Hong Kong Tribunal Orders with Mainland Data Export Compliance",
-    "summary_en": "In a recent Hong Kong-seated arbitration, the tribunal ordered a mainland company to disclose business data stored in the Mainland under the Hong Kong Arbitration Ordinance, while the company argued that data export security assessment had not been approved. The tribunal held that parties should pre-agree on data compliance arrangements in the arbitration agreement and cannot refuse disclosure solely based on domestic law restrictions. This case highlights the need to specify cross-border data transfer and evidence disclosure compliance paths in contracts.",
-    "source_en": "Source: HKIAC Case Commentary · 2026.11"
+    "title": "跨境货物买卖合同纠纷仲裁案：约定境外仲裁机构但仲裁地不明，内地法院如何认定仲裁协议效力",
+    "summary": "某内地卖方与香港买方在货物买卖合同中约定“争议提交香港某仲裁机构仲裁”，但未明确仲裁地。卖方在内地法院起诉后，买方以存在仲裁协议为由提出管辖权异议。法院认为，约定仲裁机构明确且可执行，虽未载明仲裁地，但依据仲裁机构规则可确定仲裁程序适用，仲裁协议有效，裁定驳回起诉。该案提示出海企业：涉外合同仲裁条款应明确仲裁机构、仲裁地、适用规则及语言，避免因约定不明引发管辖权争议和程序拖延。",
+    "source": "来源：最高人民法院涉外民商事审判典型案例通报（2026年）",
+    "title_en": "Cross-Border Sales Contract Arbitration: Mainland Court Upholds Arbitration Agreement Where Foreign Institution Named but Seat Unspecified",
+    "summary_en": "A mainland seller and a Hong Kong buyer agreed in a sales contract to refer disputes to a named Hong Kong arbitration institution without specifying the seat. After the seller sued in a mainland court, the buyer challenged jurisdiction on the ground of an arbitration agreement. The court held that the institution was clearly identified and the agreement operable; although the seat was not stated, the institutional rules could determine the applicable procedure, so the arbitration agreement was valid and the action was dismissed. The case reminds outbound enterprises to specify the institution, seat, rules and language in cross-border arbitration clauses to avoid jurisdictional disputes and procedural delay.",
+    "source_en": "Source: SPC typical cases on foreign-related civil and commercial adjudication (2026)"
   },
   "policy": {
-    "title": "粤港澳大湾区跨境数据流动便利化新规落地，企业数据出境合规路径进一步明晰",
-    "summary": "2026年12月，粤港澳大湾区推出跨境数据流动便利化措施，对符合条件的企业数据出境实施“白名单”管理和标准合同备案简化流程。涉及港澳的跨境商贸、金融、物流数据可在安全评估框架下更高效流动。企业应梳理数据资产，识别适用场景，利用大湾区试点政策优化数据跨境合规架构，降低合规成本。",
-    "source": "来源：广东省网信办政策解读 · 2026.12",
-    "title_en": "New Rules Facilitate Cross-Border Data Flows in the Greater Bay Area, Clarifying Data Export Compliance Paths",
-    "summary_en": "In December 2026, the Greater Bay Area introduced measures to facilitate cross-border data flows, implementing a 'whitelist' management and simplified standard contract filing process for eligible enterprise data exports. Cross-border trade, financial and logistics data involving Hong Kong and Macao can flow more efficiently under the security assessment framework. Companies should map data assets, identify applicable scenarios, and leverage GBA pilot policies to optimise data compliance architecture and reduce costs.",
-    "source_en": "Source: Guangdong Cyberspace Administration Policy Interpretation · 2026.12"
+    "title": "粤港澳大湾区跨境数据流动便利化再提速：涉外企业数据出境合规路径与负面清单管理进一步明确",
+    "summary": "2026年12月，粤港澳大湾区在跨境数据流动领域推出便利化举措，进一步明确数据出境安全评估、标准合同备案与个人信息保护认证的适用边界，并对部分低风险场景实行负面清单管理。对于在大湾区设有分支机构的出海企业，跨境传输合同、员工信息及供应链数据可适用简化路径。企业应梳理数据资产地图，区分重要数据与个人信息，完善出境合同与影响评估文件，并关注行业主管部门的动态清单调整。",
+    "source": "来源：国家网信办及广东省相关部门跨境数据流动政策解读 · 2026.12",
+    "title_en": "Greater Bay Area Accelerates Cross-Border Data Flow Facilitation: Compliance Pathways and Negative List Management Further Clarified",
+    "summary_en": "In December 2026, the Guangdong-Hong Kong-Macao Greater Bay Area introduced facilitation measures for cross-border data flows, further clarifying the boundaries of security assessments, standard contract filings and personal information protection certification, while applying negative list management to certain low-risk scenarios. Outbound enterprises with Greater Bay Area operations may use simplified pathways for cross-border transfers of contracts, employee information and supply-chain data. Companies should map their data assets, distinguish important data from personal information, refine transfer contracts and impact assessments, and monitor dynamic list adjustments by sector regulators.",
+    "source_en": "Source: CAC and Guangdong provincial authorities' policy interpretation on cross-border data flows · Dec 2026"
   },
   "analysis": {
-    "title": "秦林蒿律师研判：出口管制与经济制裁风险升级下，中国企业应建立动态合规筛查机制",
-    "summary": "秦林蒿律师研判：当前美欧出口管制与制裁清单更新频繁，且域外管辖持续扩张，中国企业面临供应链断链与次级制裁风险。建议企业建立客户与供应商动态筛查机制，将出口管制合规嵌入合同条款（如合规陈述保证、终止权），并定期开展内部合规审计。对高风险交易，应提前获取法律意见并保留决策记录，以降低执法风险。",
-    "source": "来源：律连全球 · 2026.12.29",
-    "title_en": "Attorney Qin's View: Amid Escalating Export Control and Sanctions Risks, Chinese Companies Should Build Dynamic Compliance Screening Mechanisms",
-    "summary_en": "Attorney Qin's view: With frequent updates to US and EU export control and sanctions lists and expanding extraterritorial jurisdiction, Chinese companies face supply chain disruption and secondary sanctions risks. Companies should establish dynamic screening mechanisms for customers and suppliers, embed export control compliance into contract clauses (e.g., compliance representations and termination rights), and conduct regular internal compliance audits. For high-risk transactions, obtain legal advice in advance and retain decision records to mitigate enforcement risk.",
-    "source_en": "Source: iGlobal Law · 2026.12.29"
+    "title": "秦林蒿律师研判：2027年出口管制与制裁合规压力上升，企业应建立“清单筛查+合同条款+应急响应”三道防线",
+    "summary": "秦林蒿律师研判：随着主要经济体出口管制与制裁规则持续扩围，2027年中国出海企业面临的合规压力将显著上升，尤其在半导体、先进制造、航运物流及金融支付领域。建议企业建立三道防线：一是对交易对手、最终用户及货物用途进行常态化清单筛查并留存记录；二是在合同中嵌入出口管制与制裁合规条款、终止权及责任分配机制；三是制定被列入清单或遭遇冻结时的应急响应预案，包括供应链替代、资金路径调整与监管沟通。合规不是成本，而是跨境交易的准入资格。",
+    "source": "来源：律连全球 iGlobal Law 编辑组 · 2026.12.30",
+    "title_en": "Attorney Qin's View: Rising Export Control and Sanctions Compliance Pressure in 2027 — Build a Three-Line Defence of List Screening, Contract Clauses and Emergency Response",
+    "summary_en": "Attorney Qin's view: As major economies continue to expand export control and sanctions rules, Chinese outbound enterprises will face significantly greater compliance pressure in 2027, particularly in semiconductors, advanced manufacturing, shipping and logistics, and financial payments. Companies should build three lines of defence: first, conduct routine list screening of counterparties, end users and end uses and retain records; second, embed export control and sanctions compliance clauses, termination rights and liability allocation in contracts; third, prepare emergency response plans for listing or asset freezing, including supply-chain substitution, payment-route adjustment and regulatory engagement. Compliance is not a cost but a licence to participate in cross-border trade.",
+    "source_en": "Source: iGlobal Law Editorial Team · 2026.12.30"
   },
-  "dateLabel": "2026年12月29日 · 星期二",
-  "dateLabel_en": "Tuesday, December 29, 2026",
-  "issue": 363
+  "dateLabel": "2026年12月30日 · 星期三",
+  "dateLabel_en": "Wednesday, December 30, 2026",
+  "issue": 364
 }
